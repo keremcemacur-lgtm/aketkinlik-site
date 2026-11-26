@@ -30,34 +30,6 @@
     // alttaki kapanış bölümünde zaten büyük rozetler var: bar yine kalsın (kaybolmasın)
   }
 
-  // Lansman satırı: gerçek tarih uygulamanın kullandığı ayardan okunur (events_launch_at); okunamazsa satır hiç gösterilmez.
-  (function () {
-    var box = document.getElementById('launch'); if (!box) return;
-    var hide = function () { box.hidden = true; };
-    var SB = 'https://uuowaqhrezlbafevoqfp.supabase.co', KEY = 'sb_publishable_ewHHCznhVpGxwj-Xr_j-pg_12LwJp1x';
-    var DAYS = ['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
-    var MON = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
-    var p2 = function (n) { return (n < 10 ? '0' : '') + n; };
-    fetch(SB + '/rest/v1/app_config?select=value&key=eq.events_launch_at', { headers: { apikey: KEY } })
-      .then(function (r) { return r.ok ? r.json() : []; })
-      .then(function (rows) {
-        var t = rows && rows[0] && new Date(rows[0].value).getTime();
-        if (!t || !isFinite(t) || t < Date.UTC(2026, 0, 1) || t > Date.UTC(2031, 0, 1) || t <= Date.now()) { hide(); return; }
-        var d = new Date(t + 3 * 3600e3); // Europe/Istanbul = UTC+3
-        document.getElementById('launch-when').textContent = d.getUTCDate() + ' ' + MON[d.getUTCMonth()] + ' ' + DAYS[d.getUTCDay()] + ' ' + p2(d.getUTCHours()) + ':' + p2(d.getUTCMinutes()) + '\'da';
-        var c = document.getElementById('launch-count');
-        var tick = function () {
-          var ms = t - Date.now();
-          if (ms <= 0) { box.hidden = true; clearInterval(iv); return; }
-          var s = Math.floor(ms / 1000), dd = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60), ss = s % 60;
-          c.textContent = (dd ? dd + ' gün ' : '') + p2(h) + ':' + p2(m) + ':' + p2(ss);
-        };
-        var iv = reduce ? null : setInterval(tick, 1000);
-        tick(); if (reduce && c) c.textContent = c.textContent.replace(/:\d\d$/, '');
-        box.classList.remove('pending');
-      }).catch(hide);
-  })();
-
   // Cihaza göre uygun mağaza önce gelsin
   if (ios || android) {
     document.querySelectorAll('[data-stores]').forEach(function (box) {
