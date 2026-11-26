@@ -1,0 +1,103 @@
+// AKetkinlik tanıtım sitesi: küçük, bağımlılıksız etkileşimler.
+(function () {
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ua = navigator.userAgent;
+  var ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /android/i.test(ua);
+
+  // Başlık çubuğu: kaydırınca cam efekti
+  var top = document.getElementById('top');
+  var onScroll = function () { top.classList.toggle('scrolled', window.scrollY > 12); };
+  onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Cihaza göre uygun mağaza önce gelsin
+  if (ios || android) {
+    document.querySelectorAll('[data-stores]').forEach(function (box) {
+      var mine = box.querySelector('[data-store="' + (ios ? 'ios' : 'android') + '"]');
+      if (mine) { box.insertBefore(mine, box.firstChild); mine.classList.add('prefer'); }
+    });
+  }
+
+  // Kaydırınca beliren öğeler
+  var els = [].slice.call(document.querySelectorAll('.reveal'));
+  if (reduce || !('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function (el, i) {
+      // aynı kapsayıcıdaki kardeşlere hafif gecikme
+      var sib = el.parentElement ? [].indexOf.call(el.parentElement.children, el) : 0;
+      el.style.transitionDelay = Math.min(sib, 5) * 70 + 'ms';
+      io.observe(el);
+    });
+  }
+
+  // Kayan şerit: kesintisiz döngü için satırı kopyala
+  var track = document.querySelector('.strip-track');
+  if (track && !reduce) {
+    var clone = track.firstElementChild.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    track.appendChild(clone);
+  }
+
+  // Telefondaki deste: kartlar sırayla değişir (dekoratif)
+  var cards = [].slice.call(document.querySelectorAll('.deck-card'));
+  var cat = document.getElementById('deck-cat');
+  var idx = 0;
+  if (cards.length) {
+    cards[0].classList.add('on');
+    if (!reduce) {
+      setInterval(function () {
+        if (document.hidden) return;
+        var cur = cards[idx];
+        cur.classList.remove('on'); cur.classList.add('out');
+        setTimeout(function () { cur.classList.remove('out'); }, 900);
+        idx = (idx + 1) % cards.length;
+        cards[idx].classList.add('on');
+        if (cat) cat.textContent = cards[idx].getAttribute('data-cat');
+      }, 2800);
+    }
+  }
+
+  // Fareyle hafif 3B eğim (yalnızca ince imleçli cihazlar)
+  var tilt = document.getElementById('tilt');
+  if (tilt && !reduce && window.matchMedia('(pointer: fine)').matches) {
+    var stage = tilt.parentElement;
+    stage.parentElement.addEventListener('mousemove', function (ev) {
+      var r = stage.getBoundingClientRect();
+      var x = (ev.clientX - (r.left + r.width / 2)) / r.width;
+      var y = (ev.clientY - (r.top + r.height / 2)) / r.height;
+      tilt.style.transform = 'rotateX(' + (8 - y * 10).toFixed(2) + 'deg) rotateY(' + (-16 + x * 18).toFixed(2) + 'deg) rotateZ(2deg)';
+    });
+    stage.parentElement.addEventListener('mouseleave', function () { tilt.style.transform = ''; });
+  }
+
+  // Arka planda süzülen kıvılcımlar
+  var cv = document.getElementById('sparks');
+  if (cv && !reduce && cv.getContext) {
+    var ctx = cv.getContext('2d'), dpr = Math.min(window.devicePixelRatio || 1, 2), W = 0, H = 0, pts = [], running = true;
+    var size = function () {
+      W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(Math.min(60, W * H / 16000)); pts = [];
+      for (var i = 0; i < n; i++) pts.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.6 + .4, s: Math.random() * .35 + .1, a: Math.random() * Math.PI * 2 });
+    };
+    size(); window.addEventListener('resize', size);
+    new IntersectionObserver(function (e) { running = e[0].isIntersecting; if (running) requestAnimationFrame(draw); }).observe(cv);
+    var draw = function () {
+      if (!running) return;
+      ctx.clearRect(0, 0, W, H);
+      for (var i = 0; i < pts.length; i++) {
+        var p = pts[i]; p.y -= p.s; p.a += .02; if (p.y < -5) { p.y = H + 5; p.x = Math.random() * W; }
+        ctx.globalAlpha = .35 + Math.sin(p.a) * .25;
+        ctx.fillStyle = i % 3 ? '#F39200' : '#FFD9A0';
+        ctx.beginPath(); ctx.arc(p.x + Math.sin(p.a) * 6, p.y, p.r, 0, 6.283); ctx.fill();
+      }
+      requestAnimationFrame(draw);
+    };
+    requestAnimationFrame(draw);
+  }
+})();

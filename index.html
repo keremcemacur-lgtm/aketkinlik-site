@@ -1,1 +1,295 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>AKetkinlik</title></head><body><nav><a href="index.html">AKetkinlik</a><a href="kosullar.html">Kullanım Koşulları</a><a href="gizlilik.html">Gizlilik</a><a href="destek.html">Destek</a><a href="cocuk-guvenligi.html">Çocuk Güvenliği</a></nav><h1>AKetkinlik</h1><p>Şehrindeki gençlik etkinliklerini keşfet, haritada gör, ücretsiz katıl ve fikrini paylaş. Etkinlikler AK Parti Gençlik Kolları il ve ilçe teşkilatlarının doğrulanmış organizatörleri tarafından yayınlanır.</p><p class="get"><a class="store" href="https://apps.apple.com/tr/app/id6825077803">App Store’dan indir</a> <a class="store" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app">Google Play’den indir</a></p><p><a href="kosullar.html">Kullanım Koşulları</a> · <a href="gizlilik.html">Gizlilik Politikası</a> · <a href="destek.html">Destek</a></p><footer>AKetkinlik · 19 Mayıs AK Parti Gençlik Kolları</footer></body></html>
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AKetkinlik · Sıradışı etkinlikleri keşfet</title>
+<meta name="description" content="Organizatörlerin yayınladığı, katılmaya değer etkinlikleri keşfet. Akış'ta kaydır, haritada gör, tek dokunuşla katıl. Ücretsiz, reklamsız. App Store ve Google Play'de.">
+<meta name="theme-color" content="#0D1829">
+<link rel="canonical" href="https://aketkinlik.com.tr/">
+<link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta name="apple-itunes-app" content="app-id=6825077803">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="AKetkinlik">
+<meta property="og:title" content="AKetkinlik · Kaçırma. Keşfet.">
+<meta property="og:description" content="Şehrindeki sıradışı etkinlikleri keşfet, haritada gör, tek dokunuşla katıl. Ücretsiz.">
+<meta property="og:url" content="https://aketkinlik.com.tr/">
+<meta property="og:image" content="https://aketkinlik.com.tr/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AKetkinlik uygulaması: sıradışı etkinlikleri keşfet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AKetkinlik · Kaçırma. Keşfet.">
+<meta name="twitter:description" content="Şehrindeki sıradışı etkinlikleri keşfet, haritada gör, tek dokunuşla katıl.">
+<meta name="twitter:image" content="https://aketkinlik.com.tr/assets/img/og.jpg">
+<link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"AKetkinlik","operatingSystem":"iOS, Android","applicationCategory":"SocialNetworkingApplication","inLanguage":"tr","url":"https://aketkinlik.com.tr/","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"sameAs":["https://apps.apple.com/tr/app/id6825077803","https://play.google.com/store/apps/details?id=com.aketkinlik.app"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./" aria-label="AKetkinlik ana sayfa">
+      <img src="assets/img/icon-256.png" alt="" width="36" height="36">
+      <span class="wordmark"><b>AK</b>etkinlik</span>
+    </a>
+    <nav class="top-nav" aria-label="Ana menü">
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#nasil">Nasıl çalışır</a>
+      <a href="#organizator">Organizatörler</a>
+    </nav>
+    <a class="top-cta" href="#indir">İndir</a>
+  </div>
+</header>
+
+<main id="icerik">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="glow g1"></div><div class="glow g2"></div>
+    <div class="grid-lines"></div>
+    <canvas id="sparks"></canvas>
+  </div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow reveal">Sıradışı etkinlikler, tek uygulamada</p>
+      <h1 id="hero-title" class="reveal">Kaçırma.<br><span class="hl">Keşfet.</span></h1>
+      <p class="lead reveal">Organizatörlerin yayınladığı, katılmaya değer etkinlikleri bul. Akış'ta kaydır, haritada gör, tek dokunuşla katıl.</p>
+      <div class="stores reveal" data-stores>
+        <a class="badge" data-store="ios" href="https://apps.apple.com/tr/app/id6825077803" aria-label="App Store'dan indirin">
+          <img src="assets/img/appstore-tr.svg" alt="App Store'dan İndirin" width="151" height="40">
+        </a>
+        <a class="badge" data-store="android" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app" aria-label="Google Play'den indirin">
+          <img src="assets/img/googleplay-tr.png" alt="Google Play'den İndirin" width="135" height="40">
+        </a>
+      </div>
+      <ul class="facts reveal" aria-label="Kısaca">
+        <li>Ücretsiz</li><li>Reklam yok</li><li>Giriş yapmadan gez</li>
+      </ul>
+    </div>
+
+    <div class="hero-stage" aria-hidden="true">
+      <figure class="float-card fc1"><img src="assets/img/event-concert.webp" alt="" width="960" height="540"></figure>
+      <figure class="float-card fc2"><img src="assets/img/event-lantern-festival.webp" alt="" width="960" height="540"></figure>
+      <figure class="float-card fc3"><img src="assets/img/event-mountain-hike.webp" alt="" width="960" height="540"></figure>
+      <div class="phone-3d" id="tilt">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="screen">
+            <div class="map">
+              <svg class="map-svg" viewBox="0 0 300 640" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="road" x1="0" x2="1"><stop offset="0" stop-color="#F39200" stop-opacity=".0"/><stop offset=".5" stop-color="#FFB547" stop-opacity=".9"/><stop offset="1" stop-color="#F39200" stop-opacity="0"/></linearGradient>
+                </defs>
+                <g stroke="#2A3F63" stroke-width="1" fill="none" opacity=".75">
+                  <path d="M-20 90 L320 150"/><path d="M-20 260 L320 210"/><path d="M-20 420 L320 470"/><path d="M-20 560 L320 540"/>
+                  <path d="M60 -20 L90 660"/><path d="M180 -20 L150 660"/><path d="M260 -20 L280 660"/>
+                </g>
+                <g stroke="#1F3B66" stroke-width="7" fill="none" stroke-linecap="round" opacity=".9">
+                  <path d="M-10 330 C 80 300, 120 380, 200 340 S 300 300, 320 320"/>
+                </g>
+                <path class="route" d="M40 600 C 70 520, 20 470, 90 420 S 200 380, 170 300 S 120 200, 210 140" stroke="url(#road)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </svg>
+              <span class="pin p1"><i></i></span>
+              <span class="pin p2"><i></i></span>
+              <span class="pin p3"><i></i></span>
+              <span class="pin p4"><i></i></span>
+            </div>
+            <div class="screen-top">
+              <span class="mini-logo"><img src="assets/img/favicon-64.png" alt="" width="22" height="22"></span>
+              <span class="chip on">Senin için</span><span class="chip">Yakında</span>
+            </div>
+            <div class="deck">
+              <div class="deck-card" data-cat="Kültür ve sanat"><img src="assets/img/event-open-air-cinema.webp" alt="" width="960" height="540"></div>
+              <div class="deck-card" data-cat="Doğa ve çevre"><img src="assets/img/event-campfire.webp" alt="" width="960" height="540"></div>
+              <div class="deck-card" data-cat="Spor"><img src="assets/img/event-sunrise-run.webp" alt="" width="960" height="540"></div>
+              <div class="deck-card" data-cat="Gençlik buluşmaları"><img src="assets/img/event-rooftop.webp" alt="" width="960" height="540"></div>
+              <div class="deck-info">
+                <span class="deck-cat" id="deck-cat">Kültür ve sanat</span>
+                <span class="bar w80"></span><span class="bar w55"></span>
+                <span class="join">Katıl</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="phone-shadow"></div>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#ozellikler" aria-label="Aşağı kaydır"><span></span></a>
+</section>
+
+<!-- STRIP -->
+<section class="strip" aria-label="Etkinlik türleri">
+  <div class="strip-track">
+    <ul class="strip-row">
+      <li><img src="assets/img/event-sky-lanterns.webp" alt="" loading="lazy" width="960" height="540"><span>Festival</span></li>
+      <li><img src="assets/img/event-street-food.webp" alt="" loading="lazy" width="960" height="540"><span>Sokak lezzeti</span></li>
+      <li><img src="assets/img/event-seaside-sunset.webp" alt="" loading="lazy" width="960" height="540"><span>Gün batımı</span></li>
+      <li><img src="assets/img/event-meetup-confetti.webp" alt="" loading="lazy" width="960" height="540"><span>Kutlama</span></li>
+      <li><img src="assets/img/event-tea-garden.webp" alt="" loading="lazy" width="960" height="540"><span>Söyleşi</span></li>
+      <li><img src="assets/img/event-mountain-hike.webp" alt="" loading="lazy" width="960" height="540"><span>Doğa yürüyüşü</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="ozellikler" aria-labelledby="f-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Neler yapabilirsin</p>
+      <h2 id="f-title">Uzun listeler değil,<br>katılmaya değer anlar.</h2>
+      <p class="sub">AKetkinlik, dikkat çeken buluşmaları öne çıkarır. Sana kalan tek şey seçmek ve gitmek.</p>
+    </div>
+
+    <article class="feat reveal">
+      <div class="feat-phone"><div class="mini-phone"><img src="assets/shots/akis.webp" alt="Akış ekranı: tam ekran etkinlik kartı, beğen, yorum ve paylaş düğmeleri" loading="lazy" width="585" height="1266"></div></div>
+      <div class="feat-text">
+        <span class="num">01</span>
+        <h3>Akış</h3>
+        <p>Etkinlikleri tam ekran, kaydırarak keşfet. Beğen, yorum yaz, arkadaşına gönder. <em>Senin için</em>, <em>Gündem</em> ve <em>Yakında</em> sekmeleriyle neyin öne çıktığını anında gör.</p>
+      </div>
+    </article>
+
+    <article class="feat alt reveal">
+      <div class="feat-phone"><div class="mini-phone"><img src="assets/shots/deste.webp" alt="Keşif Destesi ekranı: etkinlik kartı ile Geç, Detay ve İlgimi çekti düğmeleri" loading="lazy" width="585" height="1266"></div></div>
+      <div class="feat-text">
+        <span class="num">02</span>
+        <h3>Keşif Destesi</h3>
+        <p>Kartlar önüne gelsin. Sağa kaydır, ilgini çekti; sola kaydır, geç. Beğendiklerin favorilerine düşer, karar vermek hiç bu kadar hızlı olmamıştı.</p>
+      </div>
+    </article>
+
+    <article class="feat reveal">
+      <div class="feat-phone"><div class="mini-phone"><img src="assets/shots/harita.webp" alt="Harita ekranı: Türkiye haritası üzerinde etkinlik iğneleri ve kategori filtreleri" loading="lazy" width="585" height="1266"></div></div>
+      <div class="feat-text">
+        <span class="num">03</span>
+        <h3>Harita</h3>
+        <p>Etrafında ne var, haritada gör. Kategoriye göre süz, bir iğneye dokun, etkinliğe geç. Yol tarifi tek dokunuş uzağında.</p>
+      </div>
+    </article>
+
+    <article class="feat alt reveal">
+      <div class="feat-phone"><div class="mini-phone"><img src="assets/shots/kesfet.webp" alt="Keşfet ekranı: Keşif Destesi bandı ve öne çıkan etkinlik kartları" loading="lazy" width="585" height="1266"></div></div>
+      <div class="feat-text">
+        <span class="num">04</span>
+        <h3>Keşfet</h3>
+        <p>İlini seç, yaklaşan etkinlikleri bölüm bölüm gör. Kategori, tarih, konum ve kontenjan bir bakışta; aradığını arama ile hemen bul.</p>
+      </div>
+    </article>
+
+    <div class="more">
+      <h3 class="more-title reveal">Dahası da var</h3>
+      <ul class="tiles">
+        <li class="tile reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span><h4>Tek dokunuşla katıl</h4><p>Onay gereken etkinliklere başvur. Kontenjan doluysa yedek listede yerini al.</p></li>
+        <li class="tile reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span><h4>Hatırlatmalar</h4><p>Katıldığın etkinlik yaklaşınca ya da bir şey değişince haberin olsun.</p></li>
+        <li class="tile reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M4.9 19.1a10 10 0 0 1 0-14.2M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M19.1 4.9a10 10 0 0 1 0 14.2"/></svg></span><h4>Radar</h4><p>"Konser", "kamp", "atölye"… İlgilendiğin kelimeyi kur, eşleşen yeni etkinlikler seni bulsun.</p></li>
+        <li class="tile reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M9 17h1M14 17h1"/></svg></span><h4>Organizatörleri takip et</h4><p>Sevdiğin organizatörlerin yeni etkinlikleri Keşfet'te önüne gelsin.</p></li>
+        <li class="tile reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M9 10l2 2 4-4"/></svg></span><h4>Pasaport</h4><p>Etkinlikte yoklaman alındığında pasaportuna bir mühür basılır. Katıldıkların biriksin.</p></li>
+        <li class="tile reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><h4>Arkadaşını davet et</h4><p>Bir etkinliği paylaş ya da davet koduyla arkadaşını yanına çağır.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="how" id="nasil" aria-labelledby="h-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Nasıl çalışır</p>
+      <h2 id="h-title">Üç adımda<br>bir sonraki etkinliğin.</h2>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step-n">1</span><h3>İndir, ilini seç</h3><p>Hesap açmadan gezmeye başla. Konumunu paylaşmak istersen yakınındakiler öne çıkar.</p></li>
+      <li class="step reveal"><span class="step-n">2</span><h3>Beğendiğini bul</h3><p>Akış'ta kaydır, desteden seç ya da haritada etrafına bak. Sana uyan etkinliği kaydet.</p></li>
+      <li class="step reveal"><span class="step-n">3</span><h3>Katıl ve git</h3><p>Tek dokunuşla katıl, hatırlatmanı al. Etkinlikte QR ile yoklamanı ver, mührünü kap.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ORGANIZERS -->
+<section class="org" id="organizator" aria-labelledby="o-title">
+  <div class="wrap org-in">
+    <div class="org-copy reveal">
+      <p class="eyebrow">Organizatörler için</p>
+      <h2 id="o-title">Etkinliğini yayınla.<br><span class="hl">Duyurudan katılıma.</span></h2>
+      <p class="sub">Doğrulanmış organizatörler etkinliklerini doğrudan uygulamadan yayınlar. Duyuru yapıp beklemek yok: katılımı baştan sona uygulamada yönet.</p>
+      <ul class="checks">
+        <li>Kapak fotoğrafı, tarih, konum ve kontenjanla dakikalar içinde yayınla</li>
+        <li>Onaylı katılım ve yedek liste ile kimin geleceğini bil</li>
+        <li>Etkinlik günü QR ile yoklama al</li>
+        <li>Karne ekranında etkinliklerinin özetini ve gelme oranını gör</li>
+        <li>Katılımcılardan gelen etkinlik önerilerini oku</li>
+      </ul>
+      <div class="org-actions">
+        <a class="btn" href="mailto:keremcem.acur@gmail.com?subject=AKetkinlik%20organizat%C3%B6r%20hesab%C4%B1">Organizatör olmak için yaz</a>
+        <p class="note">Organizatör değil misin? Görmek istediğin etkinliği uygulamadaki <b>Etkinlik öner</b> ile ilet.</p>
+      </div>
+    </div>
+    <div class="org-visual reveal" aria-hidden="true">
+      <div class="ticket">
+        <div class="ticket-img"><img src="assets/img/event-lantern-festival.webp" alt="" loading="lazy" width="960" height="540"></div>
+        <div class="ticket-body">
+          <span class="t-label">Yeni etkinlik</span>
+          <span class="bar w80"></span><span class="bar w55"></span>
+          <div class="t-row"><span class="t-pill">Kontenjan</span><span class="t-pill">Onaylı katılım</span><span class="t-pill">QR yoklama</span></div>
+          <span class="t-btn">Yayınla</span>
+        </div>
+      </div>
+      <div class="qr-chip"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM18 18h3v3h-3zM14 18h2M18 14h3"/></svg><span>Yoklama</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="indir" aria-labelledby="c-title">
+  <div class="cta-bg" aria-hidden="true"><div class="glow g3"></div></div>
+  <div class="wrap cta-in reveal">
+    <img class="cta-icon" src="assets/img/icon-256.png" alt="" width="96" height="96" loading="lazy">
+    <h2 id="c-title">Bir sonraki büyük buluşma<br><span class="hl">seni bekliyor.</span></h2>
+    <p class="sub">AKetkinlik ücretsiz. Hemen indir, şehrindeki sıradışı etkinlikleri kaçırma.</p>
+    <div class="stores center" data-stores>
+      <a class="badge" data-store="ios" href="https://apps.apple.com/tr/app/id6825077803" aria-label="App Store'dan indirin">
+        <img src="assets/img/appstore-tr.svg" alt="App Store'dan İndirin" width="151" height="40" loading="lazy">
+      </a>
+      <a class="badge" data-store="android" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app" aria-label="Google Play'den indirin">
+        <img src="assets/img/googleplay-tr.png" alt="Google Play'den İndirin" width="135" height="40" loading="lazy">
+      </a>
+    </div>
+    <div class="qr-desk">
+      <img src="assets/img/qr.svg" alt="aketkinlik.com.tr adresine giden QR kod" width="112" height="112" loading="lazy">
+      <p>Bilgisayardasın mı? Telefonunun kamerasıyla okut.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="./"><img src="assets/img/icon-256.png" alt="" width="32" height="32" loading="lazy"><span class="wordmark"><b>AK</b>etkinlik</span></a>
+      <p>Şehrindeki sıradışı etkinlikler, cebinde.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Yasal ve destek">
+      <a href="kosullar.html">Kullanım Koşulları</a>
+      <a href="gizlilik.html">Gizlilik Politikası</a>
+      <a href="cocuk-guvenligi.html">Çocuk Güvenliği</a>
+      <a href="destek.html">Destek</a>
+      <a href="mailto:keremcem.acur@gmail.com">keremcem.acur@gmail.com</a>
+    </nav>
+    <p class="foot-legal">© 2026 AKetkinlik · AK Parti Gençlik Kolları izniyle geliştirilmiştir. App Store, Apple Inc.'in; Google Play, Google LLC'nin ticari markasıdır.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
