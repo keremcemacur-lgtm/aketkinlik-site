@@ -15,7 +15,9 @@
   var main = document.getElementById('cta-main'), mainS = document.getElementById('cta-main-s');
   var target = android ? PLAY : IOS;
   document.querySelectorAll('[data-os-link]').forEach(function (a) { a.href = target; });
-  if (mainS) mainS.textContent = (android ? 'Google Play\'de' : 'App Store\'da') + ' · Ücretsiz';
+  var osText = (android ? 'Google Play\'de' : 'App Store\'da') + ' · Ücretsiz';
+  document.querySelectorAll('[data-os-label]').forEach(function (n) { n.textContent = osText; });
+  if (mainS) mainS.textContent = osText;
   var sticky = document.getElementById('sticky');
   if (sticky && main && 'IntersectionObserver' in window) {
     var mobile = window.matchMedia('(max-width: 1023px)');
@@ -27,6 +29,11 @@
       document.body.classList.toggle('has-sticky', mobile.matches);
     }, { threshold: 0 });
     so.observe(main);
+    var end = document.getElementById('indir');
+    if (end) new IntersectionObserver(function (e) {
+      if (e[0].isIntersecting) { sticky.classList.remove('show'); sticky.setAttribute('aria-hidden', 'true'); }
+      else if (main.getBoundingClientRect().top < 0 && mobile.matches) { sticky.classList.add('show'); sticky.setAttribute('aria-hidden', 'false'); }
+    }, { threshold: 0.35 }).observe(end);
     // alttaki kapanış bölümünde zaten büyük rozetler var: bar yine kalsın (kaybolmasın)
   }
 
@@ -58,13 +65,22 @@
     }, 2000);
   }
 
-  // Kayan şerit: kesintisiz döngü için satırı kopyala
-  var track = document.querySelector('.strip-track');
-  if (track && !reduce) {
-    var clone = track.firstElementChild.cloneNode(true);
-    clone.setAttribute('aria-hidden', 'true');
-    track.appendChild(clone);
+  // Fotoğraf bandı: kesintisiz döngü için her satırı kopyala
+  if (!reduce) {
+    document.querySelectorAll('.band-track').forEach(function (track) {
+      var clone = track.firstElementChild.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      clone.querySelectorAll('img').forEach(function (i) { i.alt = ''; });
+      track.appendChild(clone);
+    });
   }
+
+  // Fotoğraf bandı görselleri: hero çizildikten sonra (load + kısa bekleme) yüklenir; ilk boyamayı yavaşlatmaz.
+  var loadBand = function () {
+    document.querySelectorAll('img[data-src]').forEach(function (i) { i.src = i.getAttribute('data-src'); i.removeAttribute('data-src'); });
+  };
+  var later = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 300); })(loadBand); };
+  if (document.readyState === 'complete') setTimeout(later, 600); else window.addEventListener('load', function () { setTimeout(later, 600); });
 
   // Fareyle hafif 3B eğim (yalnızca ince imleçli cihazlar)
   var tilt = document.getElementById('tilt');
