@@ -38,22 +38,24 @@
     });
   }
 
-  // Kaydırınca beliren öğeler
+  // Kaydırınca beliren öğeler. Sınıf yalnızca gözlemci kurulunca eklenir; JS yüklenmezse ya da
+  // IntersectionObserver hiç tetiklenmezse içerik görünür kalır (2 sn sonra yine görünür yapılır).
   var els = [].slice.call(document.querySelectorAll('.reveal'));
-  if (reduce || !('IntersectionObserver' in window)) {
-    els.forEach(function (el) { el.classList.add('in'); });
-  } else {
+  if (!reduce && 'IntersectionObserver' in window && els.length) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    els.forEach(function (el, i) {
-      // aynı kapsayıcıdaki kardeşlere hafif gecikme
+    els.forEach(function (el) {
       var sib = el.parentElement ? [].indexOf.call(el.parentElement.children, el) : 0;
       el.style.transitionDelay = Math.min(sib, 5) * 70 + 'ms';
       io.observe(el);
     });
+    requestAnimationFrame(function () { document.documentElement.classList.add('reveal-on'); });
+    setTimeout(function () {
+      els.forEach(function (el) { el.classList.add('in'); });
+    }, 2000);
   }
 
   // Kayan şerit: kesintisiz döngü için satırı kopyala

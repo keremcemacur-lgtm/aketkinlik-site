@@ -187,9 +187,9 @@ section{scroll-margin-top:70px}
 .foot-nav a:hover{opacity:1;color:var(--amber)}
 .foot-legal{color:var(--dim2);font-size:13px}
 
-/* reveal */
-.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .9s var(--ease)}
-.js .reveal.in{opacity:1;transform:none}
+/* Reveal: içerik varsayılan olarak görünür. JS, gözlemci kurulunca .reveal-on ekler; kurulamazsa ya da hiç çalışmazsa hiçbir şey gizlenmez. */
+.reveal-on .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .9s var(--ease)}
+.reveal-on .reveal.in{opacity:1;transform:none}
 
 @keyframes breathe{50%{opacity:.32;transform:translate(-50%,-50%) scale(1.08)}}
 @keyframes floaty{50%{translate:0 -12px}}
@@ -241,7 +241,7 @@ section{scroll-margin-top:70px}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
-  .js .reveal{opacity:1;transform:none}
+  .reveal-on .reveal{opacity:1;transform:none;transition:none}
   .strip-track{transform:none}
   .strip{overflow-x:auto}
   #sparks{display:none}
