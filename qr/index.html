@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AKetkinlik</title><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0;url=/?ref=billboard">
+<link rel="canonical" href="https://aketkinlik.com.tr/">
+<script>
+// /qr → ana sayfa (?ref=billboard); varsa diğer sorgu parametreleri ve # korunur.
+var q = new URLSearchParams(location.search); if (!q.has('ref')) q.set('ref', 'billboard');
+location.replace('/?' + q.toString() + location.hash);
+</script></head>
+<body style="background:#0D1829;color:#F3EEE6;font-family:sans-serif;text-align:center;padding:40px"><a style="color:#FFB547" href="/?ref=billboard">AKetkinlik'e git</a></body></html>

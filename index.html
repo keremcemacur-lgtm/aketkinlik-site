@@ -25,6 +25,7 @@
 <meta name="twitter:description" content="Şehrindeki sıradışı etkinlikleri keşfet, haritada gör, tek dokunuşla katıl.">
 <meta name="twitter:image" content="https://aketkinlik.com.tr/assets/img/og.jpg">
 <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/shots/hero-akis.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="assets/site.css">
 <script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
@@ -37,7 +38,7 @@
 <header class="top" id="top">
   <div class="wrap top-in">
     <a class="brand" href="./" aria-label="AKetkinlik ana sayfa">
-      <img src="assets/img/icon-256.png" alt="" width="36" height="36">
+      <img src="assets/img/icon-72.png" alt="" width="36" height="36">
       <span class="wordmark"><b>AK</b>etkinlik</span>
     </a>
     <nav class="top-nav" aria-label="Ana menü">
@@ -45,7 +46,7 @@
       <a href="#nasil">Nasıl çalışır</a>
       <a href="#organizator">Organizatörler</a>
     </nav>
-    <a class="top-cta" href="#indir">İndir</a>
+    <a class="top-cta" href="https://apps.apple.com/tr/app/id6825077803" data-os-link>İndir</a>
   </div>
 </header>
 
@@ -60,65 +61,44 @@
   </div>
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <p class="eyebrow reveal">Sıradışı etkinlikler, tek uygulamada</p>
-      <h1 id="hero-title" class="reveal">Kaçırma.<br><span class="hl">Keşfet.</span></h1>
-      <p class="lead reveal">Organizatörlerin yayınladığı, katılmaya değer etkinlikleri bul. Akış'ta kaydır, haritada gör, tek dokunuşla katıl.</p>
-      <div class="stores reveal" data-stores>
-        <a class="badge" data-store="ios" href="https://apps.apple.com/tr/app/id6825077803" aria-label="App Store'dan indirin">
-          <img src="assets/img/appstore-tr.svg" alt="App Store'dan İndirin" width="151" height="40">
+      <p class="eyebrow rise r1">Şehrindeki sıradışı etkinlikler</p>
+      <h1 id="hero-title" class="rise r2">Kaçırma.<br><span class="hl">Keşfet.</span></h1>
+      <p class="lead rise r3">Organizatörlerin yayınladığı, katılmaya değer buluşmalar. Kaydır, haritada gör, tek dokunuşla katıl.</p>
+
+      <div class="cta-box rise r4">
+        <a class="cta-main" id="cta-main" href="https://apps.apple.com/tr/app/id6825077803" data-os-link>
+          <span class="cta-main-t">Hemen indir</span>
+          <span class="cta-main-s" id="cta-main-s">App Store'da · Ücretsiz</span>
         </a>
-        <a class="badge" data-store="android" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app" aria-label="Google Play'den indirin">
-          <img src="assets/img/googleplay-tr.png" alt="Google Play'den İndirin" width="135" height="40">
-        </a>
+        <div class="stores" data-stores>
+          <a class="badge" data-store="ios" href="https://apps.apple.com/tr/app/id6825077803" aria-label="App Store'dan indirin">
+            <img src="assets/img/appstore-tr.svg" alt="App Store'dan İndirin" width="151" height="40">
+          </a>
+          <a class="badge" data-store="android" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app" aria-label="Google Play'den indirin">
+            <img src="assets/img/googleplay-tr.png" alt="Google Play'den İndirin" width="135" height="40">
+          </a>
+        </div>
       </div>
-      <ul class="facts reveal" aria-label="Kısaca">
-        <li>Ücretsiz</li><li>Reklam yok</li><li>Giriş yapmadan gez</li>
+
+      <ul class="facts rise r5" aria-label="Kısaca">
+        <li>Reklam yok</li><li>Giriş yapmadan gez</li>
       </ul>
+
+      <div class="launch pending rise r5" id="launch">
+        <p class="launch-t">Etkinlikler <b id="launch-when"></b> açılıyor</p>
+        <p class="launch-c" id="launch-count" aria-hidden="true"></p>
+        <p class="launch-s">Şimdi indir, uygulama başlayınca haber versin.</p>
+      </div>
     </div>
 
     <div class="hero-stage" aria-hidden="true">
-      <figure class="float-card fc1"><img src="assets/img/event-concert.webp" alt="" width="960" height="540"></figure>
-      <figure class="float-card fc2"><img src="assets/img/event-lantern-festival.webp" alt="" width="960" height="540"></figure>
-      <figure class="float-card fc3"><img src="assets/img/event-mountain-hike.webp" alt="" width="960" height="540"></figure>
+      <figure class="float-card fc1"><img src="assets/img/h-concert.webp" alt="" width="440" height="275" decoding="async"></figure>
+      <figure class="float-card fc2"><img src="assets/img/h-lantern-festival.webp" alt="" width="440" height="275" decoding="async"></figure>
+      <figure class="float-card fc3"><img src="assets/img/h-mountain-hike.webp" alt="" width="440" height="275" decoding="async"></figure>
       <div class="phone-3d" id="tilt">
         <div class="phone">
           <div class="phone-notch"></div>
-          <div class="screen">
-            <div class="map">
-              <svg class="map-svg" viewBox="0 0 300 640" preserveAspectRatio="xMidYMid slice">
-                <defs>
-                  <linearGradient id="road" x1="0" x2="1"><stop offset="0" stop-color="#F39200" stop-opacity=".0"/><stop offset=".5" stop-color="#FFB547" stop-opacity=".9"/><stop offset="1" stop-color="#F39200" stop-opacity="0"/></linearGradient>
-                </defs>
-                <g stroke="#2A3F63" stroke-width="1" fill="none" opacity=".75">
-                  <path d="M-20 90 L320 150"/><path d="M-20 260 L320 210"/><path d="M-20 420 L320 470"/><path d="M-20 560 L320 540"/>
-                  <path d="M60 -20 L90 660"/><path d="M180 -20 L150 660"/><path d="M260 -20 L280 660"/>
-                </g>
-                <g stroke="#1F3B66" stroke-width="7" fill="none" stroke-linecap="round" opacity=".9">
-                  <path d="M-10 330 C 80 300, 120 380, 200 340 S 300 300, 320 320"/>
-                </g>
-                <path class="route" d="M40 600 C 70 520, 20 470, 90 420 S 200 380, 170 300 S 120 200, 210 140" stroke="url(#road)" stroke-width="3" fill="none" stroke-linecap="round"/>
-              </svg>
-              <span class="pin p1"><i></i></span>
-              <span class="pin p2"><i></i></span>
-              <span class="pin p3"><i></i></span>
-              <span class="pin p4"><i></i></span>
-            </div>
-            <div class="screen-top">
-              <span class="mini-logo"><img src="assets/img/favicon-64.png" alt="" width="22" height="22"></span>
-              <span class="chip on">Senin için</span><span class="chip">Yakında</span>
-            </div>
-            <div class="deck">
-              <div class="deck-card" data-cat="Kültür ve sanat"><img src="assets/img/event-open-air-cinema.webp" alt="" width="960" height="540"></div>
-              <div class="deck-card" data-cat="Doğa ve çevre"><img src="assets/img/event-campfire.webp" alt="" width="960" height="540"></div>
-              <div class="deck-card" data-cat="Spor"><img src="assets/img/event-sunrise-run.webp" alt="" width="960" height="540"></div>
-              <div class="deck-card" data-cat="Gençlik buluşmaları"><img src="assets/img/event-rooftop.webp" alt="" width="960" height="540"></div>
-              <div class="deck-info">
-                <span class="deck-cat" id="deck-cat">Kültür ve sanat</span>
-                <span class="bar w80"></span><span class="bar w55"></span>
-                <span class="join">Katıl</span>
-              </div>
-            </div>
-          </div>
+          <div class="screen"><img src="assets/shots/hero-akis.webp" alt="" width="480" height="1039" decoding="async"></div>
         </div>
         <div class="phone-shadow"></div>
       </div>
@@ -177,15 +157,6 @@
       </div>
     </article>
 
-    <article class="feat alt reveal">
-      <div class="feat-phone"><div class="mini-phone"><img src="assets/shots/kesfet.webp" alt="Keşfet ekranı: Keşif Destesi bandı ve öne çıkan etkinlik kartları" loading="lazy" width="585" height="1266"></div></div>
-      <div class="feat-text">
-        <span class="num">04</span>
-        <h3>Keşfet</h3>
-        <p>İlini seç, yaklaşan etkinlikleri bölüm bölüm gör. Kategori, tarih, konum ve kontenjan bir bakışta; aradığını arama ile hemen bul.</p>
-      </div>
-    </article>
-
     <div class="more">
       <h3 class="more-title reveal">Dahası da var</h3>
       <ul class="tiles">
@@ -234,17 +205,9 @@
         <p class="note">Organizatör değil misin? Görmek istediğin etkinliği uygulamadaki <b>Etkinlik öner</b> ile ilet.</p>
       </div>
     </div>
-    <div class="org-visual reveal" aria-hidden="true">
-      <div class="ticket">
-        <div class="ticket-img"><img src="assets/img/event-lantern-festival.webp" alt="" loading="lazy" width="960" height="540"></div>
-        <div class="ticket-body">
-          <span class="t-label">Yeni etkinlik</span>
-          <span class="bar w80"></span><span class="bar w55"></span>
-          <div class="t-row"><span class="t-pill">Kontenjan</span><span class="t-pill">Onaylı katılım</span><span class="t-pill">QR yoklama</span></div>
-          <span class="t-btn">Yayınla</span>
-        </div>
-      </div>
-      <div class="qr-chip"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM18 18h3v3h-3zM14 18h2M18 14h3"/></svg><span>Yoklama</span></div>
+    <div class="org-visual reveal">
+      <div class="feat-phone"><div class="mini-phone org-phone"><img src="assets/shots/olustur.webp" alt="Yeni etkinlik ekranı: kapak fotoğrafı, galeri, başlık, kategori ve açıklama alanları" loading="lazy" width="585" height="1266"></div></div>
+      <div class="qr-chip" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM18 18h3v3h-3zM14 18h2M18 14h3"/></svg><span>QR yoklama</span></div>
     </div>
   </div>
 </section>
@@ -290,6 +253,11 @@
   </div>
 </footer>
 
+<div class="sticky-bar" id="sticky" aria-hidden="true">
+  <img src="assets/img/icon-72.png" alt="" width="40" height="40">
+  <div class="sb-t"><b>AKetkinlik</b><span>Ücretsiz · Kaçırma. Keşfet.</span></div>
+  <a class="sb-btn" id="sticky-btn" href="https://apps.apple.com/tr/app/id6825077803" tabindex="-1" data-os-link>İndir</a>
+</div>
 <script src="assets/site.js" defer></script>
 </body>
 </html>
