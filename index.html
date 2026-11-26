@@ -25,7 +25,7 @@
 <meta name="twitter:description" content="Şehrindeki sıradışı etkinlikleri keşfet, haritada gör, tek dokunuşla katıl.">
 <meta name="twitter:image" content="https://aketkinlik.com.tr/assets/img/og.jpg">
 <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/shots/hero-akis.webp" as="image" type="image/webp">
+<link rel="preload" href="assets/img/d-open-air-cinema.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/below.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="assets/below.css"></noscript>
@@ -93,7 +93,42 @@
       <div class="phone-3d" id="tilt">
         <div class="phone">
           <div class="phone-notch"></div>
-          <div class="screen"><img src="assets/shots/hero-akis.webp" alt="" width="480" height="1039" decoding="async"></div>
+          <div class="screen">
+            <div class="map">
+              <svg class="map-svg" viewBox="0 0 300 640" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="road" x1="0" x2="1"><stop offset="0" stop-color="#F39200" stop-opacity=".0"/><stop offset=".5" stop-color="#FFB547" stop-opacity=".9"/><stop offset="1" stop-color="#F39200" stop-opacity="0"/></linearGradient>
+                </defs>
+                <g stroke="#2A3F63" stroke-width="1" fill="none" opacity=".75">
+                  <path d="M-20 90 L320 150"/><path d="M-20 260 L320 210"/><path d="M-20 420 L320 470"/><path d="M-20 560 L320 540"/>
+                  <path d="M60 -20 L90 660"/><path d="M180 -20 L150 660"/><path d="M260 -20 L280 660"/>
+                </g>
+                <g stroke="#1F3B66" stroke-width="7" fill="none" stroke-linecap="round" opacity=".9">
+                  <path d="M-10 330 C 80 300, 120 380, 200 340 S 300 300, 320 320"/>
+                </g>
+                <path class="route" d="M40 600 C 70 520, 20 470, 90 420 S 200 380, 170 300 S 120 200, 210 140" stroke="url(#road)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </svg>
+              <span class="pin p1"><i></i></span>
+              <span class="pin p2"><i></i></span>
+              <span class="pin p3"><i></i></span>
+              <span class="pin p4"><i></i></span>
+            </div>
+            <div class="screen-top">
+              <span class="mini-logo"><img src="assets/img/favicon-64.png" alt="" width="22" height="22"></span>
+              <span class="chip on">Senin için</span><span class="chip">Yakında</span>
+            </div>
+            <div class="deck">
+              <div class="deck-card on" data-cat="Kültür ve sanat"><img src="assets/img/d-open-air-cinema.webp" alt="" width="480" height="270" decoding="async"></div>
+              <div class="deck-card" data-cat="Doğa ve çevre"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/d-campfire.webp" alt="" width="480" height="270" decoding="async"></div>
+              <div class="deck-card" data-cat="Spor"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/d-sunrise-run.webp" alt="" width="480" height="270" decoding="async"></div>
+              <div class="deck-card" data-cat="Gençlik buluşmaları"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/d-rooftop.webp" alt="" width="480" height="270" decoding="async"></div>
+              <div class="deck-info">
+                <span class="deck-cat" id="deck-cat">Kültür ve sanat</span>
+                <span class="bar w80"></span><span class="bar w55"></span>
+                <span class="join">Katıl</span>
+              </div>
+            </div>
+          </div>
         </div>
         <div class="phone-shadow"></div>
       </div>

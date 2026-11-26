@@ -82,6 +82,35 @@
   var later = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 300); })(loadBand); };
   if (document.readyState === 'complete') setTimeout(later, 600); else window.addEventListener('load', function () { setTimeout(later, 600); });
 
+  // Telefondaki deste: kartlar sırayla değişir. Animasyonlar ilk boyamadan sonra başlar.
+  var startHeroMotion = function () {
+    if (!reduce) document.documentElement.classList.add('anim-on');
+    var cards = [].slice.call(document.querySelectorAll('.deck-card'));
+    var cat = document.getElementById('deck-cat');
+    var idx = 0;
+    if (cards.length) {
+      cards[0].classList.add('on');
+      cards.forEach(function (c) {
+        var img = c.querySelector('img[data-src]');
+        if (img) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
+      });
+      if (!reduce) {
+        setInterval(function () {
+          if (document.hidden) return;
+          var cur = cards[idx];
+          cur.classList.remove('on'); cur.classList.add('out');
+          setTimeout(function () { cur.classList.remove('out'); }, 900);
+          idx = (idx + 1) % cards.length;
+          cards[idx].classList.add('on');
+          if (cat) cat.textContent = cards[idx].getAttribute('data-cat');
+        }, 2800);
+      }
+    }
+  };
+  var laterHero = function () { setTimeout(startHeroMotion, 400); };
+  if (document.readyState === 'complete') laterHero();
+  else window.addEventListener('load', laterHero);
+
   // Fareyle hafif 3B eğim (yalnızca ince imleçli cihazlar)
   var tilt = document.getElementById('tilt');
   if (tilt && !reduce && window.matchMedia('(pointer: fine)').matches) {
