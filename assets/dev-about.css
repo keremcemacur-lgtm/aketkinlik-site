@@ -1,0 +1,101 @@
+/* Küçük “Geliştirici hakkında” tetikleyici ve pencere */
+.dev-about-open{
+  appearance:none;
+  background:none;
+  border:0;
+  padding:0;
+  margin:0;
+  font:inherit;
+  color:inherit;
+  cursor:pointer;
+  text-decoration:underline;
+  text-underline-offset:3px;
+  text-decoration-thickness:1px;
+  text-decoration-color:color-mix(in srgb, currentColor 55%, transparent);
+}
+.dev-about-open:hover,
+.dev-about-open:focus-visible{
+  text-decoration-color:currentColor;
+}
+.dev-about[hidden]{display:none !important}
+.dev-about:not([hidden]){
+  position:fixed;
+  inset:0;
+  z-index:200;
+  display:grid;
+  place-items:end center;
+  padding:16px 16px calc(16px + env(safe-area-inset-bottom));
+}
+@media (min-width:600px){
+  .dev-about:not([hidden]){place-items:center;padding:24px}
+}
+.dev-about-backdrop{
+  position:absolute;
+  inset:0;
+  background:rgba(13,24,41,.62);
+}
+.dev-about-panel:focus,.dev-about-panel:focus-visible{outline:none}
+.dev-about-panel{
+  position:relative;
+  z-index:1;
+  width:min(400px,100%);
+  background:#111F36;
+  color:#F3EEE6;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:16px;
+  padding:22px 44px 22px 22px;
+  box-shadow:0 18px 50px rgba(0,0,0,.45);
+  font-family:inherit;
+}
+.dev-about-name{
+  margin:0 0 6px;
+  font-size:18px;
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:-.015em;
+  color:#F3EEE6;
+}
+.dev-about-role{
+  margin:0 0 14px;
+  font-size:14px;
+  line-height:1.4;
+  font-weight:400;
+  color:#A3AEC0;
+}
+.dev-about-gh{
+  margin:0;
+  font-size:14px;
+  font-weight:600;
+  overflow-wrap:break-word;
+  line-height:1.4;
+}
+.dev-about-gh a{
+  color:#FFB547;
+  text-decoration:none;
+}
+.dev-about-gh a:hover{text-decoration:underline;text-underline-offset:3px}
+.dev-about-url{display:block;margin-top:2px;font-weight:500;color:#FFB547;opacity:.92;font-size:13px}
+.dev-about-close{
+  appearance:none;
+  position:absolute;
+  top:8px;
+  right:8px;
+  width:36px;
+  height:36px;
+  border:0;
+  border-radius:10px;
+  background:transparent;
+  color:#A3AEC0;
+  font-size:22px;
+  line-height:1;
+  cursor:pointer;
+}
+.dev-about-close:hover,
+.dev-about-close:focus-visible{color:#F3EEE6;background:rgba(255,255,255,.06)}
+body.dev-about-open-lock{overflow:hidden}
+@media (prefers-reduced-motion:no-preference){
+  .dev-about:not([hidden]) .dev-about-backdrop{animation:dev-about-fade .18s ease}
+  .dev-about:not([hidden]) .dev-about-panel{animation:dev-about-in .2s ease}
+}
+@keyframes dev-about-fade{from{opacity:0}to{opacity:1}}
+@keyframes dev-about-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}

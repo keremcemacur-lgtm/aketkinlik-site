@@ -3,5 +3,20 @@
 <title>Sayfa bulunamadı · AKetkinlik</title><meta name="robots" content="noindex">
 <link rel="icon" type="image/png" href="/assets/img/favicon-64.png">
 <link rel="stylesheet" href="/assets/site.css">
-<style>.nf{min-height:100svh;display:grid;place-items:center;text-align:center;padding:40px 20px}.nf img{width:84px;height:84px;border-radius:22px;margin:0 auto 24px}.nf h1{font-size:44px;margin-bottom:12px}.nf p{color:var(--dim);margin-bottom:26px}.nf a.go{display:inline-block;background:var(--flame);color:var(--ink);font-weight:600;text-decoration:none;padding:12px 22px;border-radius:999px}</style>
-</head><body><main class="nf"><div><img src="/assets/img/icon-256.png" alt=""><h1>Bu sayfa <span class="hl">kaçmış.</span></h1><p>Aradığın sayfa yok ama keşfedilecek çok şey var.</p><a class="go" href="/">Ana sayfaya dön</a></div></main></body></html>
+<link rel="stylesheet" href="/assets/dev-about.css">
+<style>body{min-height:100svh;display:flex;flex-direction:column}.nf{flex:1;display:grid;place-items:center;text-align:center;padding:40px 20px}.nf img{width:84px;height:84px;border-radius:22px;margin:0 auto 24px}.nf h1{font-size:44px;margin-bottom:12px}.nf p{color:var(--dim);margin-bottom:26px}.nf a.go{display:inline-block;background:var(--flame);color:var(--ink);font-weight:600;text-decoration:none;padding:12px 22px;border-radius:999px}</style>
+</head><body><main class="nf"><div><img src="/assets/img/icon-256.png" alt=""><h1>Bu sayfa <span class="hl">kaçmış.</span></h1><p>Aradığın sayfa yok ama keşfedilecek çok şey var.</p><a class="go" href="/">Ana sayfaya dön</a></div></main>
+<footer class="nf-foot"><p><button type="button" class="dev-about-open" aria-haspopup="dialog" aria-controls="dev-about" aria-expanded="false">Geliştirici hakkında</button></p></footer>
+<div class="dev-about" id="dev-about" hidden>
+  <div class="dev-about-backdrop" data-dev-about-close tabindex="-1"></div>
+  <div class="dev-about-panel" role="dialog" aria-modal="true" aria-labelledby="dev-about-title" tabindex="-1">
+    <button type="button" class="dev-about-close" aria-label="Kapat" data-dev-about-close>&times;</button>
+    <p class="dev-about-name" id="dev-about-title">Keremcem Acur</p>
+    <p class="dev-about-role">AK Parti 19 Mayıs İlçe AR-GE Birim Başkanı</p>
+    <p class="dev-about-gh"><a href="https://github.com/keremcemacur-lgtm" target="_blank" rel="noopener">GitHub →<br><span class="dev-about-url">github.com/keremcemacur-lgtm</span></a></p>
+  </div>
+</div>
+<script src="/assets/dev-about.js" defer></script>
+<style>.nf-foot{text-align:center;padding:8px 20px calc(24px + env(safe-area-inset-bottom));color:var(--dim2,#8391A8);font-size:13px}.nf-foot p{margin:0}</style>
+</body></html>
+

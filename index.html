@@ -28,10 +28,11 @@
 <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/img/d-open-air-cinema.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/dev-about.css">
 <link rel="stylesheet" href="assets/below.css" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="assets/below.css"></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MobileApplication","name":"AKetkinlik","description":"AKetkinlik: AK Parti Gençlik Kolları için ücretsiz etkinlik uygulaması. AK Gençlik ve teşkilat etkinliklerini keşfet, haritada gör, katıl.","operatingSystem":"iOS, Android","applicationCategory":"SocialNetworkingApplication","inLanguage":"tr","url":"https://aketkinlik.com.tr/","image":"https://aketkinlik.com.tr/assets/img/og.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"installUrl":["https://apps.apple.com/tr/app/aketkinlik/id6825077803","https://play.google.com/store/apps/details?id=com.aketkinlik.app"],"sameAs":["https://apps.apple.com/tr/app/aketkinlik/id6825077803","https://play.google.com/store/apps/details?id=com.aketkinlik.app"]}
+{"@context":"https://schema.org","@type":"MobileApplication","name":"AKetkinlik","description":"AKetkinlik: AK Parti Gençlik Kolları için ücretsiz etkinlik uygulaması. AK Gençlik ve teşkilat etkinliklerini keşfet, haritada gör, katıl.","operatingSystem":"iOS, Android","applicationCategory":"SocialNetworkingApplication","inLanguage":"tr","url":"https://aketkinlik.com.tr/","image":"https://aketkinlik.com.tr/assets/img/og.jpg","offers":{"@type":"Offer","price":"0","priceCurrency":"TRY"},"installUrl":["https://apps.apple.com/tr/app/aketkinlik/id6825077803","https://play.google.com/store/apps/details?id=com.aketkinlik.app"],"sameAs":["https://apps.apple.com/tr/app/aketkinlik/id6825077803","https://play.google.com/store/apps/details?id=com.aketkinlik.app"],"author":{"@type":"Person","name":"Keremcem Acur","jobTitle":"AK Parti 19 Mayıs İlçe AR-GE Birim Başkanı","sameAs":["https://github.com/keremcemacur-lgtm"]},"creator":{"@type":"Person","name":"Keremcem Acur","jobTitle":"AK Parti 19 Mayıs İlçe AR-GE Birim Başkanı","sameAs":["https://github.com/keremcemacur-lgtm"]}}
 </script>
 </head>
 <body>
@@ -285,7 +286,7 @@
       <a href="destek.html">Destek</a>
       <a href="mailto:keremcem.acur@gmail.com">keremcem.acur@gmail.com</a>
     </nav>
-    <p class="foot-legal">© 2026 AKetkinlik · App Store, Apple Inc.'in; Google Play, Google LLC'nin ticari markasıdır.</p>
+    <p class="foot-legal">© 2026 AKetkinlik · App Store, Apple Inc.'in; Google Play, Google LLC'nin ticari markasıdır. · <button type="button" class="dev-about-open" aria-haspopup="dialog" aria-controls="dev-about" aria-expanded="false">Geliştirici hakkında</button></p>
   </div>
 </footer>
 
@@ -294,6 +295,16 @@
   <div class="sb-t"><b>AKetkinlik</b><span>Ücretsiz · Kaçırma. Keşfet.</span></div>
   <a class="sb-btn" id="sticky-btn" href="https://apps.apple.com/tr/app/id6825077803" tabindex="-1" data-os-link>İndir</a>
 </div>
+<div class="dev-about" id="dev-about" hidden>
+  <div class="dev-about-backdrop" data-dev-about-close tabindex="-1"></div>
+  <div class="dev-about-panel" role="dialog" aria-modal="true" aria-labelledby="dev-about-title" tabindex="-1">
+    <button type="button" class="dev-about-close" aria-label="Kapat" data-dev-about-close>&times;</button>
+    <p class="dev-about-name" id="dev-about-title">Keremcem Acur</p>
+    <p class="dev-about-role">AK Parti 19 Mayıs İlçe AR-GE Birim Başkanı</p>
+    <p class="dev-about-gh"><a href="https://github.com/keremcemacur-lgtm" target="_blank" rel="noopener">GitHub →<br><span class="dev-about-url">github.com/keremcemacur-lgtm</span></a></p>
+  </div>
+</div>
+<script src="assets/dev-about.js" defer></script>
 <script src="assets/site.js" defer></script>
 </body>
 </html>
