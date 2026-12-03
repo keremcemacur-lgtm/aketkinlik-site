@@ -1,0 +1,42 @@
+# AKetkinlik
+
+> Ücretsiz etkinlik uygulaması. Resmi site: https://aketkinlik.com.tr/
+
+AKetkinlik, etkinlikleri keşfetmek, haritada görmek ve katılmak için geliştirilmiş ücretsiz bir mobil uygulamadır. iOS ve Android'de sunulur. Reklam yoktur; etkinlikler hesap açmadan gezilebilir, katılım için giriş gerekir.
+
+Geliştirici: Keremcem Acur, AK Parti 19 Mayıs İlçe AR-GE Birim Başkanı (Samsun, 19 Mayıs).
+İşleten: 19 Mayıs AK Parti Gençlik Kolları, Atatürk Bulvarı, No:118, 55420 19 Mayıs / Samsun.
+
+## Uygulama ne işe yarar
+
+- Etkinlikleri tam ekran akışta kaydırarak keşfetme (Senin için, Gündem, Yakında)
+- Keşif destesi: kartları sağa veya sola kaydırarak seçme; beğenilenler favorilere eklenir
+- Haritada yakındaki etkinlikleri görme, kategoriye göre süzme, yol tarifi
+- Tek dokunuşla katılma; onay gereken etkinliklere başvuru ve yedek liste
+- Hatırlatmalar
+- Radar: ilgilenilen kelimelerle eşleşen yeni etkinliklerden haberdar olma
+- Organizatörleri takip etme
+- Pasaport: etkinlikte yoklama alınca mühür
+- Arkadaş daveti ve paylaşım
+- İl seçerek başlama; konum paylaşılırsa yakındakiler öne çıkar
+- QR ile yoklama
+
+AK Parti Gençlik Kolları il ve ilçe başkanlıkları ile yöneticileri, teşkilat etkinliklerini uygulamada yayınlayabilir (kapak, tarih, konum, kontenjan; onaylı katılım ve yedek liste; QR yoklama; canlı program; duyuru ve etkinlik önerileri). Teşkilat hesabı için: keremcem.acur@gmail.com. Teşkilat yöneticisi olmayanlar, uygulamadaki "Etkinlik öner" ile öneri iletebilir.
+
+AKetkinlik ücretsizdir.
+
+## Bağlantılar
+
+- Site: https://aketkinlik.com.tr/
+- App Store: https://apps.apple.com/tr/app/aketkinlik/id6825077803
+- Google Play: https://play.google.com/store/apps/details?id=com.aketkinlik.app
+- Geliştirici GitHub: https://github.com/keremcemacur-lgtm
+- Destek: https://aketkinlik.com.tr/destek.html
+- Kullanım Koşulları: https://aketkinlik.com.tr/kosullar.html
+- Gizlilik: https://aketkinlik.com.tr/gizlilik.html
+- Çocuk Güvenliği: https://aketkinlik.com.tr/cocuk-guvenligi.html
+- İletişim: keremcem.acur@gmail.com
+
+## English
+
+AKetkinlik is a free iOS and Android events app. Users can browse events in a full-screen feed, a swipe deck, and a map; join in one tap; get reminders; follow organizers; and check in with QR. There are no ads, and events can be browsed without an account (signing in is required to join). It is developed by Keremcem Acur, Head of the R&D Unit of the AK Party 19 Mayıs District organization in Samsun, Türkiye, and operated by 19 Mayıs AK Parti Gençlik Kolları. AK Party Youth branches can publish and manage their events in the app. Official site: https://aketkinlik.com.tr/
