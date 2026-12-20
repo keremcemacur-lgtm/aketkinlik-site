@@ -41,7 +41,7 @@ var ua=navigator.userAgent||'',ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.te
 var a=document.getElementById('ios'),b=document.getElementById('and'),c=a.parentNode;
 if(ios){a.className='st main';}else if(andr){b.className='st main';c.insertBefore(b,a);}else{a.className='st main';}
 var st=document.getElementById('st'),pl=document.getElementById('pl');
-function fail(){st.innerHTML='';st.textContent='Bu video bulunamadı veya artık yayında değil.';}
+function fail(){pl.innerHTML='';pl.appendChild(st);st.innerHTML='';st.textContent='Bu video bulunamadı veya artık yayında değil.';}
 var id=(new URLSearchParams(location.search).get('id')||'').trim();
 if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)){fail();return;}
 fetch(SB+'/rest/v1/rpc/video_get',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({p_id:id})})
