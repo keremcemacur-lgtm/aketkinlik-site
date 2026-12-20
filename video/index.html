@@ -42,24 +42,36 @@ body{background:#0b1730;color:#fff;font-family:system-ui,-apple-system,"Segoe UI
 .sheet .ic{display:flex;justify-content:center;gap:10px}.sheet .ic span{width:46px;height:46px;border-radius:50%;background:#FFF4E6;display:flex;align-items:center;justify-content:center}
 .sheet .ic svg{width:25px;height:25px;fill:#F39200}
 .sheet .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:#F1F5F9;color:#13294B;font-size:22px;line-height:36px;cursor:pointer}
+.openapp{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none;font-weight:700;font-size:13px;line-height:1;padding:11px 14px;border-radius:999px;background:#F39200;color:#13294B;box-shadow:0 1px 3px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent}
+.openapp:active{transform:scale(.97)}
+.openapp svg{width:15px;height:15px;fill:none;stroke:#13294B;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.st.open{background:#13294B;border-color:#13294B;color:#fff}
+.sheet .st.open{background:#13294B;border-color:#13294B;color:#fff}
+.nofb{margin:10px 0 0;font-size:13px;line-height:1.4;color:#cbd5e1;text-align:center;background:rgba(255,255,255,.07);border-radius:12px;padding:10px 12px}
+.sheet .nofb{color:#475569;background:#F1F5F9}
+.nofb a{color:#F39200;font-weight:700}
 .foot{text-align:center;font-size:12px;color:#94a3b8;margin-top:14px}.foot a{color:#cbd5e1}
 </style></head>
 <body><div class="wrap">
-<div class="top"><a class="brand" href="/">AK<b>etkinlik</b></a><span style="font-size:13px;color:#94a3b8">Akış</span></div>
+<div class="top"><a class="brand" href="/">AK<b>etkinlik</b></a><a class="openapp" id="openTop" data-open href="#cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>AKetkinlik'te Aç</a></div>
 <div class="stage" style="position:relative"><div class="player" id="pl"><div class="state" id="st"><div class="spin" aria-label="Yükleniyor"></div></div></div>
 <div class="rail" id="rail" hidden>
 <button type="button" id="lk" aria-label="Beğen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2 0 3.4 1 4.4 2.3l1 1.2 1-1.2c1-1.3 2.4-2.3 4.4-2.3 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
 <button type="button" id="cm" aria-label="Yorumlar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 4.9 3.6 6.5L5 22l4.3-2.2c.9.2 1.8.3 2.7.3 5.5 0 10-3.8 10-8.6S17.5 3 12 3z"/></svg></button>
 </div></div>
 <div class="info" id="info" hidden><div class="owner"><img id="av" alt="" hidden><span class="ini" id="ini" hidden></span><span id="on"></span></div><p class="cap" id="cap" hidden></p></div>
-<section class="cta"><h2>AKetkinlik'i İndir</h2><p>Daha fazla video ve yakınındaki etkinlikler için uygulamayı ücretsiz indir.</p>
+<section class="cta" id="cta"><h2>AKetkinlik'i İndir</h2><p>Daha fazla video ve yakınındaki etkinlikler için uygulamayı ücretsiz indir.</p>
+<a class="st open" id="openCta" data-open href="#cta">AKetkinlik'te Aç</a>
 <a class="st" id="ios" href="https://apps.apple.com/tr/app/id6825077803"> App Store'dan İndir</a>
+<p class="nofb" id="fbCta" hidden></p>
 <a class="st" id="and" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app">&#9654; Google Play'den İndir</a></section>
 <div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mt"><div class="sheet">
 <button type="button" class="x" id="mx" aria-label="Kapat">&times;</button>
 <div class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2 0 3.4 1 4.4 2.3l1 1.2 1-1.2c1-1.3 2.4-2.3 4.4-2.3 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 4.9 3.6 6.5L5 22l4.3-2.2c.9.2 1.8.3 2.7.3 5.5 0 10-3.8 10-8.6S17.5 3 12 3z"/></svg></span></div>
 <h2 id="mt">Beğenmek ve yorum yapmak için AKetkinlik'i indir</h2><p>Videoları beğen, yorum yap, yakınındaki etkinlikleri keşfet.</p>
+<a class="st open" id="openSheet" data-open href="#cta">AKetkinlik'te Aç</a>
 <a class="st" id="mios" href="https://apps.apple.com/tr/app/id6825077803"> App Store'dan İndir</a>
+<p class="nofb" id="fbSheet" hidden></p>
 <a class="st" id="mand" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app">&#9654; Google Play'den İndir</a>
 </div></div>
 <p class="foot"><a href="/">AKetkinlik nedir?</a> · <a href="/gizlilik.html">Gizlilik</a></p>
@@ -122,5 +134,43 @@ function load(attempt){
  }).catch(function(){if(to)clearTimeout(to);if(attempt<2){setTimeout(function(){load(attempt+1);},1000*(attempt+1));}else netfail();});
 }
 load();
+})();
+</script>
+<script>
+// "AKetkinlik'te Aç": uygulamayı açmayı dener (iOS: aketkinlik://, Android: intent:// + Play yedeği, ac.js ile aynı kural).
+// Uygulamadaki tek video ekranı /video/[id]; geçerli kimlik yoksa Akış açılır. Sayfa açılışta kendiliğinden uygulamaya yönlenmez, video izlenmeye devam eder.
+(function(){
+var PKG='com.aketkinlik.app',PLAY='https://play.google.com/store/apps/details?id='+PKG,APPSTORE='https://apps.apple.com/tr/app/id6825077803';
+var ua=navigator.userAgent||'',isAndr=/Android/i.test(ua),isIOS=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&'ontouchend' in document);
+var vid=(new URLSearchParams(location.search).get('id')||'').trim().toLowerCase();
+var ok=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(vid);
+var path=ok?'video/'+vid:'akis';
+function appUrl(){return isAndr?'intent://'+path+'#Intent;scheme=aketkinlik;package='+PKG+';S.browser_fallback_url='+encodeURIComponent(PLAY)+';end':'aketkinlik://'+path;}
+var links=document.querySelectorAll('[data-open]');
+for(var i=0;i<links.length;i++)links[i].href=(isAndr||isIOS)?appUrl():'#cta';
+if(!isAndr&&!isIOS){ // Masaüstü: uygulama açılamaz; indirme bölümüne götür.
+ for(var j=0;j<links.length;j++)links[j].addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('cta');if(t)t.scrollIntoView({behavior:'smooth',block:'center'});});
+ return;
+}
+if(isAndr)return; // Android intent:// uygulama yoksa kendisi Google Play'e gider.
+// iOS: uygulama yoksa Safari "adres geçersiz" uyarısı verir ve sayfa yerinde kalır; kısa süre sonra mağaza seçeneğini nazikçe göster.
+var timer=null,left=false;
+function markLeft(){left=true;}
+document.addEventListener('visibilitychange',function(){if(document.hidden)markLeft();});
+window.addEventListener('pagehide',markLeft);
+window.addEventListener('blur',markLeft);
+function showFallback(fromSheet){
+ var fb=document.getElementById(fromSheet?'fbSheet':'fbCta');if(!fb)return;
+ fb.textContent='';
+ fb.appendChild(document.createTextNode('Uygulama açılmadıysa AKetkinlik henüz yüklü olmayabilir. '));
+ var a=document.createElement('a');a.href=APPSTORE;a.textContent='App Store\'dan indir';fb.appendChild(a);
+ fb.hidden=false;
+ if(!fromSheet){try{fb.scrollIntoView({behavior:'smooth',block:'nearest'});}catch(e){}}
+}
+for(var k=0;k<links.length;k++)links[k].addEventListener('click',function(){
+ var fromSheet=!!this.closest('#modal');
+ left=false;if(timer)clearTimeout(timer);
+ timer=setTimeout(function(){timer=null;if(!left&&!document.hidden)showFallback(fromSheet);},2200);
+});
 })();
 </script></body></html>

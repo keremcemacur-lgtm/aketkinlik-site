@@ -1,0 +1,37 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "2QN9Z8F26A.com.aketkinlik.app"
+        ],
+        "components": [
+          {
+            "/": "/video",
+            "comment": "Video paylaşım sayfası (/video/?id=...)"
+          },
+          {
+            "/": "/video/*",
+            "comment": "Video paylaşım sayfası alt yolları"
+          },
+          {
+            "/": "/etkinlik",
+            "comment": "Etkinlik paylaşım sayfası (/etkinlik/?id=...)"
+          },
+          {
+            "/": "/etkinlik/*",
+            "comment": "Etkinlik paylaşım sayfası alt yolları"
+          },
+          {
+            "/": "/davet",
+            "comment": "Davetiye sayfası (/davet/?k=...)"
+          },
+          {
+            "/": "/davet/*",
+            "comment": "Davetiye sayfası alt yolları"
+          }
+        ]
+      }
+    ]
+  }
+}
