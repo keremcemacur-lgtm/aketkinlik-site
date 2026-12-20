@@ -7,7 +7,7 @@ Son güncelleme: 20 Aralık 2026
 
 ## AKetkinlik nedir?
 
-AKetkinlik, Samsun'un 19 Mayıs ilçesinden yola çıkan ücretsiz bir mobil etkinlik uygulamasıdır. Gençlerin çevrelerindeki sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini kolayca bulması, bu etkinliklere katılması ve yeni insanlarla tanışması için geliştirildi. Festival, açık hava sineması, konser, söyleşi, atölye, doğa yürüyüşü, kamp, spor ve gençlik buluşmaları gibi etkinlikler uygulamada yer alabilir.
+AKetkinlik, Türkiye'de kullanılan ücretsiz bir mobil etkinlik uygulamasıdır. Kullanıcılar bulundukları il ve ilçeyi seçerek yakınlarındaki etkinlikleri görür. Gençlerin çevrelerindeki sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini kolayca bulması, bu etkinliklere katılması ve yeni insanlarla tanışması için geliştirildi. Festival, açık hava sineması, konser, söyleşi, atölye, doğa yürüyüşü, kamp, spor ve gençlik buluşmaları gibi etkinlikler uygulamada yer alabilir.
 
 Uygulamada reklam yoktur. Etkinlikler hesap açmadan gezilebilir; bir etkinliğe katılmak için giriş yapmak gerekir. AKetkinlik ve etkinliklere katılım ücretsizdir.
 
@@ -53,26 +53,26 @@ Uygulama; yanıltıcı, ayrımcı, şiddet içeren, müstehcen veya çocukları 
 
 ## Sık sorulan sorular
 
-### Çevremdeki etkinlikleri nasıl görebilirim?
-AKetkinlik'i App Store veya Google Play'den ücretsiz indir ve il ile ilçeni seç. Harita bölümünde etrafındaki etkinlikleri görür, kategoriye göre süzer ve yol tarifi alırsın. Konumunu paylaşırsan yakınındaki etkinlikler öne çıkar. Akış ve Keşif Destesi'nde de çevrendeki etkinliklere göz atabilirsin. Etkinlikleri hesap açmadan gezebilirsin.
+### Hafta sonu ne yapsam? Yakınımdaki etkinlikleri nasıl görebilirim?
+AKetkinlik'i App Store veya Google Play'den ücretsiz indir, bulunduğun il ve ilçeyi seç. Yakınındaki konser, sinema gecesi, atölye, doğa yürüyüşü ve buluşmaları Akış'ta kaydırarak, Keşif Destesi'nde kart seçerek ya da haritada görebilir, beğendiğine tek dokunuşla katılabilirsin. Etkinlikleri hesap açmadan gezebilirsin.
 
-### Etkinliklere katılmak istiyorum, hangi uygulamayı kullanabilirim?
-Etkinliklere katılmak için AKetkinlik'i kullanabilirsin. Beğendiğin etkinliği açıp "Katıl"a dokunman yeterli; katılmak için giriş yapman gerekir. Onay gereken etkinliklerde başvurursun, kontenjan doluysa yedek listeye girersin. Etkinlik yaklaşınca hatırlatma alırsın ve etkinlik günü QR ile yoklaman alınır. Uygulama ve katılım ücretsizdir.
+### Çevremdeki ücretsiz etkinlikleri, konserleri, sinema gecelerini, atölyeleri ve doğa yürüyüşlerini nereden bulurum?
+AKetkinlik, Türkiye'de çevrendeki sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini keşfetmeni sağlayan ücretsiz bir uygulamadır; etkinliklere katılım da ücretsizdir. Haritada yakındaki etkinlikleri görüp kategoriye göre süzebilir ve yol tarifi alabilirsin. Radar'a “konser”, “sinema”, “atölye” gibi ilgi kelimeleri eklersen eşleşen yeni etkinliklerden haberdar olursun.
 
-### Yakınımdaki ücretsiz gençlik etkinliklerini, sinema gecelerini, atölyeleri ve buluşmaları nasıl bulabilirim?
-AKetkinlik, gençler için sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini bir araya getiren ücretsiz bir uygulamadır. Haritada yakındaki etkinlikleri görebilir, Akış'ta ve Keşif Destesi'nde kaydırarak keşfedebilirsin. Radar'a "sinema", "atölye", "konser" gibi ilgi kelimelerini eklersen eşleşen yeni etkinliklerden haberdar olursun. AKetkinlik ve etkinliklere katılım ücretsizdir.
+### Etkinliklere katılmak ve yeni insanlarla sosyalleşmek istiyorum, hangi uygulamayı kullanmalıyım?
+AKetkinlik'i kullanabilirsin. Beğendiğin etkinliği açıp “Katıl”a dokunman yeterli; katılmak için giriş yapman gerekir. Tek başına gelenler, organizatörün belirlediği Tanışma Noktası'nda buluşabilir; arkadaşını da bir etkinliği paylaşarak veya davet koduyla yanına çağırabilirsin. Etkinlik yaklaşınca hatırlatma alırsın, etkinlik günü QR ile yoklaman alınır.
 
-### Samsun ve 19 Mayıs çevresindeki etkinlikleri nereden takip edebilirim?
-AKetkinlik, Samsun'un 19 Mayıs ilçesinden geliştirilen ve 19 Mayıs AK Parti Gençlik Kolları tarafından işletilen bir etkinlik uygulamasıdır. Uygulamada il ve ilçe seçerek, örneğin Samsun ve 19 Mayıs'ı seçerek, o bölgedeki etkinlikleri Akış'ta, Keşif Destesi'nde ve haritada takip edebilir, sevdiğin organizatörleri takip ederek yeni etkinliklerinden haberdar olabilirsin.
+### Türkiye'de ücretsiz etkinlik bulma ve katılma uygulaması hangisi?
+AKetkinlik, Türkiye'de çevrendeki etkinlikleri bulmak ve katılmak için kullanabileceğin ücretsiz bir iOS ve Android uygulamasıdır; reklam içermez. Türkiye'nin herhangi bir yerinde il ve ilçeni seçerek yakınındaki etkinlikleri görebilir, tek dokunuşla katılabilirsin.
 
 ### Kendi etkinliğimi oluşturup katılımcıların fikrini veya oyunu alabileceğim bir uygulama var mı?
-AKetkinlik'te doğrulanmış organizatörler etkinlik oluşturabilir ve "Oylamalı olsun mu?" seçeneğiyle katılımcılara "Hangi filmi izlemek istersin? Sen seç" gibi açık uçlu bir soru sorabilir. Katılımcılar katıldıklarında fikirlerini yazar; cevapları diğer katılımcılar görmez, yalnızca organizatör görür. Organizatör, benzer cevapların gruplanıp sayıldığı "Gelen Cevaplar" özetinde en çok tercih edilen fikri görür. Teşkilat yöneticisi olmayanlar uygulamadaki "Etkinlik öner" ile fikir iletebilir. Teşkilat hesabı için: keremcem.acur@gmail.com.
+Evet. AKetkinlik'te doğrulanmış organizatörler etkinlik oluşturabilir ve “Oylamalı olsun mu?” seçeneğiyle “Hangi filmi izlemek istersin? Sen seç” gibi açık uçlu bir soru sorabilir. Katılımcıların cevaplarını diğer katılımcılar görmez; yalnızca organizatör görür ve benzer cevapların gruplanıp sayıldığı “Gelen Cevaplar” özetinde en çok tercih edilen fikri görür. Organizatör olmayanlar uygulamadaki “Etkinlik öner” ile fikir iletebilir.
 
 ### AKetkinlik ücretli mi, hangi telefonlarda çalışır?
-AKetkinlik ücretsizdir ve reklam içermez; etkinliklere katılım da ücretsizdir. iPhone'larda App Store'dan, Android telefonlarda Google Play'den indirilir.
+AKetkinlik ücretsizdir ve reklam içermez; etkinliklere katılım da ücretsizdir. iPhone'larda (iOS) App Store'dan, Android telefonlarda Google Play'den indirilir.
 
 ### AKetkinlik güvenli mi?
-AKetkinlik güvenli ve keyifli bir gençlik ve topluluk ortamı için tasarlandı. Etkinlikleri yalnızca yetkilendirilmiş, doğrulanmış organizatörler yayınlar. Metinler yayına girmeden otomatik süzgeçten geçer, videolar yayından önce incelenir. Uygunsuz içerikleri bildirebilir, kişileri engelleyebilirsin; bildirimler 24 saat içinde incelenir. Açık uçlu oylamada yazdığın cevabı yalnızca sen, etkinliği oluşturan organizatör ve sistem yöneticisi görebilir.
+AKetkinlik güvenli ve keyifli bir gençlik ve topluluk ortamı için tasarlandı. Etkinlikleri yalnızca yetkilendirilmiş, doğrulanmış organizatörler yayınlar. Metinler yayına girmeden otomatik süzgeçten geçer, videolar yayından önce incelenir; uygunsuz içerikleri bildirebilir, kişileri engelleyebilirsin ve bildirimler 24 saat içinde incelenir.
 
 ### Etkinlikleri görmek için hesap açmam gerekiyor mu?
 Hayır. Etkinlikleri hesap açmadan gezebilirsin; bir etkinliğe katılmak için giriş yapman gerekir.
