@@ -6,55 +6,121 @@
 <meta property="og:title" content="AKetkinlik Akış'ta bir video"><meta property="og:description" content="Videoyu izle, AKetkinlik'i ücretsiz indir.">
 <meta property="og:image" content="https://aketkinlik.com.tr/assets/img/og.jpg"><meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AKetkinlik Akış'ta bir video"><meta name="twitter:description" content="Videoyu izle, AKetkinlik'i ücretsiz indir."><meta name="twitter:image" content="https://aketkinlik.com.tr/assets/img/og.jpg">
+<link rel="icon" href="data:,">
 <style>
 *{box-sizing:border-box}html,body{margin:0}
 body{background:#0b1730;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;display:flex;justify-content:center}
 .wrap{width:100%;max-width:460px;padding:12px 12px calc(20px + env(safe-area-inset-bottom))}
 .top{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 10px}
 .brand{font-weight:800;letter-spacing:.06em;color:#fff;text-decoration:none;font-size:15px}.brand b{color:#F39200}
-.player{position:relative;background:#000;border-radius:18px;overflow:hidden;aspect-ratio:9/16;max-height:68vh;margin:0 auto;border-bottom:3px solid #F39200}
-.player video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
-.state{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:#cbd5e1;font-size:16px;line-height:1.4}
+.player{position:relative;width:100%;background:#000;border-radius:18px;overflow:hidden;aspect-ratio:9/16;max-height:68vh;min-height:200px;margin:0 auto;border-bottom:3px solid #F39200}
+.player.wide{aspect-ratio:16/9;max-height:none}
+.player.square{aspect-ratio:1/1}
+.player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;display:block}
+.state{position:absolute;inset:0;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;text-align:center;padding:24px;color:#cbd5e1;font-size:16px;line-height:1.4}
 .spin{width:34px;height:34px;border:3px solid rgba(255,255,255,.2);border-top-color:#F39200;border-radius:50%;animation:s 1s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+.retry{font:inherit;font-weight:700;color:#13294B;background:#F39200;border:0;border-radius:12px;padding:11px 22px}
 .info{padding:12px 4px 4px}.owner{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px}
 .owner img{width:36px;height:36px;border-radius:50%;object-fit:cover;background:#1e3a66}
-.cap{margin:8px 0 0;font-size:15px;line-height:1.45;color:#e2e8f0;white-space:pre-wrap;word-break:break-word}
+.owner .ini{width:36px;height:36px;border-radius:50%;background:#1e3a66;display:flex;align-items:center;justify-content:center;font-size:15px;color:#fff}
+.cap{margin:8px 0 0;font-size:15px;line-height:1.45;color:#e2e8f0;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
 .cta{margin-top:14px;background:#fff;color:#13294B;border-radius:18px;padding:16px}
 .cta h2{margin:0 0 4px;font-size:19px}.cta p{margin:0 0 12px;color:#475569;font-size:14px}
 .st{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:16px;padding:13px;border-radius:12px;margin-top:8px;border:1.5px solid #13294B;color:#13294B;background:#fff}
 .st.main{background:#F39200;border-color:#F39200;color:#13294B}
+[hidden]{display:none!important}
+.rail{position:absolute;right:8px;bottom:104px;display:flex;flex-direction:column;gap:16px;z-index:3}
+.rail button{width:48px;height:48px;border-radius:50%;border:0;padding:0;background:rgba(11,23,48,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.rail button:active{transform:scale(.92)}
+.rail svg{width:27px;height:27px;fill:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.player.wide .rail,.player.square .rail{bottom:64px;gap:10px}
+.player.wide .rail button,.player.square .rail button{width:42px;height:42px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center;z-index:20;padding:12px}
+.sheet{position:relative;width:100%;max-width:440px;background:#fff;color:#13294B;border-radius:22px;padding:26px 18px calc(18px + env(safe-area-inset-bottom));text-align:center;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}
+.sheet h2{margin:6px 0 6px;font-size:20px;line-height:1.3}.sheet p{margin:0 0 10px;color:#475569;font-size:14px}
+.sheet .ic{display:flex;justify-content:center;gap:10px}.sheet .ic span{width:46px;height:46px;border-radius:50%;background:#FFF4E6;display:flex;align-items:center;justify-content:center}
+.sheet .ic svg{width:25px;height:25px;fill:#F39200}
+.sheet .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:#F1F5F9;color:#13294B;font-size:22px;line-height:36px;cursor:pointer}
 .foot{text-align:center;font-size:12px;color:#94a3b8;margin-top:14px}.foot a{color:#cbd5e1}
 </style></head>
 <body><div class="wrap">
 <div class="top"><a class="brand" href="/">AK<b>etkinlik</b></a><span style="font-size:13px;color:#94a3b8">Akış</span></div>
-<div class="player" id="pl"><div class="state" id="st"><div class="spin" aria-label="Yükleniyor"></div></div></div>
-<div class="info" id="info" hidden><div class="owner"><img id="av" alt="" hidden><span id="on"></span></div><p class="cap" id="cap" hidden></p></div>
+<div class="stage" style="position:relative"><div class="player" id="pl"><div class="state" id="st"><div class="spin" aria-label="Yükleniyor"></div></div></div>
+<div class="rail" id="rail" hidden>
+<button type="button" id="lk" aria-label="Beğen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2 0 3.4 1 4.4 2.3l1 1.2 1-1.2c1-1.3 2.4-2.3 4.4-2.3 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></button>
+<button type="button" id="cm" aria-label="Yorumlar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 4.9 3.6 6.5L5 22l4.3-2.2c.9.2 1.8.3 2.7.3 5.5 0 10-3.8 10-8.6S17.5 3 12 3z"/></svg></button>
+</div></div>
+<div class="info" id="info" hidden><div class="owner"><img id="av" alt="" hidden><span class="ini" id="ini" hidden></span><span id="on"></span></div><p class="cap" id="cap" hidden></p></div>
 <section class="cta"><h2>AKetkinlik'i İndir</h2><p>Daha fazla video ve yakınındaki etkinlikler için uygulamayı ücretsiz indir.</p>
 <a class="st" id="ios" href="https://apps.apple.com/tr/app/id6825077803"> App Store'dan İndir</a>
-<a class="st" id="and" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app">▶ Google Play'den İndir</a></section>
+<a class="st" id="and" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app">&#9654; Google Play'den İndir</a></section>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mt"><div class="sheet">
+<button type="button" class="x" id="mx" aria-label="Kapat">&times;</button>
+<div class="ic"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.6 4.5c2 0 3.4 1 4.4 2.3l1 1.2 1-1.2c1-1.3 2.4-2.3 4.4-2.3 3.6 0 5.7 3.8 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg></span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 4.9 3.6 6.5L5 22l4.3-2.2c.9.2 1.8.3 2.7.3 5.5 0 10-3.8 10-8.6S17.5 3 12 3z"/></svg></span></div>
+<h2 id="mt">Beğenmek ve yorum yapmak için AKetkinlik'i indir</h2><p>Videoları beğen, yorum yap, yakınındaki etkinlikleri keşfet.</p>
+<a class="st" id="mios" href="https://apps.apple.com/tr/app/id6825077803"> App Store'dan İndir</a>
+<a class="st" id="mand" href="https://play.google.com/store/apps/details?id=com.aketkinlik.app">&#9654; Google Play'den İndir</a>
+</div></div>
 <p class="foot"><a href="/">AKetkinlik nedir?</a> · <a href="/gizlilik.html">Gizlilik</a></p>
 </div>
+<noscript><p style="color:#fff;padding:16px">Videoyu izlemek için tarayıcıda JavaScript açık olmalı.</p></noscript>
 <script>
 (function(){
 var SB='https://uuowaqhrezlbafevoqfp.supabase.co',KEY='sb_publishable_ewHHCznhVpGxwj-Xr_j-pg_12LwJp1x';
 var ua=navigator.userAgent||'',ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&'ontouchend' in document),andr=/Android/i.test(ua);
 var a=document.getElementById('ios'),b=document.getElementById('and'),c=a.parentNode;
 if(ios){a.className='st main';}else if(andr){b.className='st main';c.insertBefore(b,a);}else{a.className='st main';}
+var ma=document.getElementById('mios'),mb=document.getElementById('mand');
+if(ios){ma.className='st main';}else if(andr){mb.className='st main';mb.parentNode.insertBefore(mb,ma);}else{ma.className='st main';}
+var modal=document.getElementById('modal'),rail=document.getElementById('rail'),lastFocus=null;
+function openModal(){lastFocus=document.activeElement;modal.hidden=false;document.getElementById('mx').focus();}
+function closeModal(){modal.hidden=true;if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+document.getElementById('lk').onclick=openModal;document.getElementById('cm').onclick=openModal;
+document.getElementById('mx').onclick=closeModal;
+modal.onclick=function(e){if(e.target===modal)closeModal();};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeModal();});
 var st=document.getElementById('st'),pl=document.getElementById('pl');
-function fail(){pl.innerHTML='';pl.appendChild(st);st.innerHTML='';st.textContent='Bu video bulunamadı veya artık yayında değil.';}
+function clear(el){while(el.firstChild)el.removeChild(el.firstChild);}
+function show(msg,retry){
+ rail.hidden=true;clear(pl);clear(st);var p=document.createElement('div');p.textContent=msg;st.appendChild(p);
+ if(retry){var bt=document.createElement('button');bt.type='button';bt.className='retry';bt.textContent='Tekrar dene';bt.onclick=function(){loading();load();};st.appendChild(bt);}
+ pl.appendChild(st);
+}
+function loading(){clear(pl);clear(st);var s=document.createElement('div');s.className='spin';s.setAttribute('aria-label','Yükleniyor');st.appendChild(s);pl.appendChild(st);}
+function fail(){show('Bu video bulunamadı veya artık yayında değil.',false);}
+function netfail(){show('Video yüklenemedi. İnternet bağlantını kontrol edip tekrar dene.',true);}
+function shape(w,h){if(!w||!h)return;pl.className='player'+(w>h*1.15?' wide':(Math.abs(w-h)<=h*0.15?' square':''));}
 var id=(new URLSearchParams(location.search).get('id')||'').trim();
 if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)){fail();return;}
-fetch(SB+'/rest/v1/rpc/video_get',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({p_id:id})})
-.then(function(r){return r.ok?r.json():null}).then(function(v){
- if(!v||v.status!=='approved'||!v.url){fail();return;}
- var vd=document.createElement('video');vd.controls=true;vd.setAttribute('playsinline','');vd.preload='metadata';
- if(v.thumb_url)vd.poster=v.thumb_url;vd.src=v.url;vd.onerror=fail;
- pl.innerHTML='';pl.appendChild(vd);
- document.getElementById('on').textContent=v.owner_name||'Bir kullanıcı';
- if(v.owner_avatar){var av=document.getElementById('av');av.src=v.owner_avatar;av.hidden=false;}
- if(v.caption){var cp=document.getElementById('cap');cp.textContent=v.caption;cp.hidden=false;}
- document.getElementById('info').hidden=false;
- document.title=(v.owner_name||'AKetkinlik')+' · AKetkinlik Akış';
-}).catch(fail);
+function load(attempt){
+ attempt=attempt||0;
+ var ctl=('AbortController' in window)?new AbortController():null, to=ctl?setTimeout(function(){ctl.abort();},15000):null;
+ fetch(SB+'/rest/v1/rpc/video_get',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({p_id:id}),signal:ctl?ctl.signal:undefined,cache:'no-store'})
+ .then(function(r){if(to)clearTimeout(to);if(!r.ok)throw new Error('http '+r.status);return r.json();})
+ .then(function(v){
+  if(!v||v.status!=='approved'||!v.url){fail();return;}
+  shape(v.width,v.height);
+  var vd=document.createElement('video');
+  vd.controls=true;vd.setAttribute('controls','');vd.playsInline=true;vd.setAttribute('playsinline','');vd.setAttribute('webkit-playsinline','');
+  vd.preload='metadata';vd.setAttribute('preload','metadata');
+  if(v.thumb_url)vd.poster=v.thumb_url;
+  var src=document.createElement('source');src.src=v.url+(v.thumb_url?'':'#t=0.001');src.type='video/mp4';vd.appendChild(src);
+  var tries=0;
+  vd.onerror=function(){ if(tries<1){tries++;setTimeout(function(){try{vd.load();}catch(e){}},1200);} else netfail(); };
+  vd.onloadedmetadata=function(){shape(vd.videoWidth||v.width,vd.videoHeight||v.height);};
+  clear(pl);pl.appendChild(vd);rail.hidden=false;
+  try{vd.load();}catch(e){}
+  var name=v.owner_name||'Bir kullanıcı';
+  document.getElementById('on').textContent=name;
+  var av=document.getElementById('av'),ini=document.getElementById('ini');
+  ini.textContent=name.charAt(0).toLocaleUpperCase('tr');ini.hidden=false;
+  if(v.owner_avatar){av.onerror=function(){av.hidden=true;};av.onload=function(){av.hidden=false;ini.hidden=true;};av.src=v.owner_avatar;}
+  if(v.caption&&String(v.caption).trim()){var cp=document.getElementById('cap');cp.textContent=v.caption;cp.hidden=false;}
+  document.getElementById('info').hidden=false;
+  document.title=name+' · AKetkinlik Akış';
+ }).catch(function(){if(to)clearTimeout(to);if(attempt<2){setTimeout(function(){load(attempt+1);},1000*(attempt+1));}else netfail();});
+}
+load();
 })();
 </script></body></html>
