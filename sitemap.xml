@@ -2,19 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aketkinlik.com.tr/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://aketkinlik.com.tr/llms.txt</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://aketkinlik.com.tr/llms-full.txt</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://aketkinlik.com.tr/destek.html</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -26,13 +32,13 @@
   </url>
   <url>
     <loc>https://aketkinlik.com.tr/gizlilik.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://aketkinlik.com.tr/cocuk-guvenligi.html</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

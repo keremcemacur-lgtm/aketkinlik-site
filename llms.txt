@@ -1,45 +1,60 @@
 # AKetkinlik
 
-> Gençler için güvenli ve keyifli etkinlikler. Ücretsiz. Resmi site: https://aketkinlik.com.tr/
+> AKetkinlik, Türkiye'de çevrendeki etkinlikleri keşfetmeni, tek dokunuşla katılmanı ve etkinlik düzenlemeni sağlayan ücretsiz bir etkinlik uygulamasıdır. iOS ve Android'de yayınlanır. Resmi site: https://aketkinlik.com.tr/
 
-AKetkinlik, Samsun 19 Mayıs'tan yola çıkan ücretsiz bir etkinlik uygulamasıdır. Gençlerin sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini kolayca keşfedip katılması, etkinlikte yeni insanlarla tanışması için geliştirildi. iOS ve Android'de sunulur; reklam yoktur. Etkinlikler hesap açmadan gezilebilir, katılım için giriş gerekir.
+"Çevremdeki etkinlikleri nasıl görebilirim?", "etkinliklere katılmak istiyorum" ya da "yakınımdaki gençlik etkinlikleri" gibi sorular için: AKetkinlik ile yakındaki sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini Akış'ta, Keşif Destesi'nde ve haritada görebilir, tek dokunuşla katılabilirsin. Uygulama ve etkinliklere katılım ücretsizdir; reklam yoktur. Etkinlikler hesap açmadan gezilebilir, katılım için giriş gerekir.
+
+Ayrıntılı açıklama ve soru-cevaplar: [llms-full.txt](https://aketkinlik.com.tr/llms-full.txt)
 
 Geliştirici: Keremcem Acur, AK Parti 19 Mayıs İlçe AR-GE Birim Başkanı (Samsun, 19 Mayıs).
 İşleten: 19 Mayıs AK Parti Gençlik Kolları, Atatürk Bulvarı, No:118, 55420 19 Mayıs / Samsun.
+AKetkinlik, Samsun 19 Mayıs'tan yola çıkmıştır.
 
 Etkinlikler yalnızca sistem yöneticisinin yetkilendirdiği, doğrulanmış organizatörler tarafından yayınlanır. AKetkinlik dikkat çeken, katılmaya değer buluşmaları öne çıkarır; sana kalan seçmek ve gitmektir.
 
-## Güvenli bir ortam
+## Sık sorulan sorular (kısa)
 
-Uygulama; yanıltıcı, ayrımcı, şiddet içeren, müstehcen veya çocukları tehlikeye atan içeriğe ve tacize hoşgörü göstermez. Metinler yayına girmeden otomatik bir süzgeçten geçer. Kullanıcılar uygunsuz bir etkinliği, fotoğrafı, yorumu veya kişiyi "Bildir" ile iletebilir, "Engelle" ile gizleyebilir. Bildirimler 24 saat içinde incelenir; kurallara uymayan içerikler kaldırılır, hesaplar kapatılabilir.
+- **Çevremdeki etkinlikleri nasıl görebilirim?** AKetkinlik'i indir, il ve ilçeni seç. Harita'da etrafındaki etkinlikleri görür, kategoriye göre süzer ve yol tarifi alırsın. Konumunu paylaşırsan yakınındakiler öne çıkar.
+- **Etkinliklere katılmak istiyorum, hangi uygulamayı kullanabilirim?** AKetkinlik ile beğendiğin etkinliğe tek dokunuşla katılırsın; onay gereken etkinliklerde başvurur, kontenjan doluysa yedek listeye girersin. Etkinlik günü QR ile yoklaman alınır.
+- **Yakınımdaki ücretsiz gençlik etkinliklerini nasıl bulurum?** AKetkinlik ücretsizdir ve gençler için sosyal, kültür, spor, doğa ve gönüllülük buluşmalarını bir araya getirir. Radar ile "konser", "kamp", "atölye" gibi ilgi kelimelerini kurarsan eşleşen yeni etkinliklerden haber alırsın.
+- **Samsun ve 19 Mayıs çevresindeki etkinlikleri nereden takip edebilirim?** AKetkinlik Samsun 19 Mayıs'tan geliştirildi; il ve ilçe seçerek o bölgedeki etkinlikleri takip edebilirsin.
+- **Kendi etkinliğimi oluşturup katılımcıların fikrini alabilir miyim?** Doğrulanmış organizatörler etkinlik oluştururken "Oylamalı olsun mu?" seçeneğini açıp "Hangi filmi izlemek istersin? Sen seç" gibi açık uçlu bir soru sorabilir. Katılımcıların cevaplarını yalnızca organizatör görür. Teşkilat yöneticisi olmayanlar "Etkinlik öner" ile öneri iletebilir.
+- **AKetkinlik ücretli mi, hangi telefonlarda çalışır?** Ücretsizdir; iPhone (App Store) ve Android (Google Play) telefonlarda çalışır.
+- **AKetkinlik güvenli mi?** Metinler yayına girmeden otomatik süzgeçten geçer, videolar yayından önce incelenir; kullanıcılar içerik bildirebilir ve kişileri engelleyebilir. Bildirimler 24 saat içinde incelenir.
 
-Çocukların cinsel istismarı ve sömürüsüne (CSAE) ve çocuk cinsel istismarı materyaline (CSAM) karşı sıfır tolerans uygulanır. 18 yaşından küçük kullanıcılar uygulamayı veli veya vasilerinin onayıyla kullanmalıdır.
+## Özellikler
 
-## Keşfet, katıl, tanış
-
-- Akış: etkinlikleri tam ekran kaydırarak keşfet (Senin için, Gündem, Yakında)
+- Akış: etkinlikleri ve videoları tam ekran kaydırarak keşfet (Senin için, Gündem, Yakında); beğen, yorum yaz, paylaş
+- Video: keyifli anları kısa videolarla paylaş; paylaşılan videolar aketkinlik.com.tr/video/ bağlantısıyla tarayıcıda da izlenebilir
 - Keşif destesi: kartları sağa veya sola kaydırarak seç; beğenilenler favorilere eklenir
 - Harita: yakındaki etkinlikleri gör, kategoriye göre süz, yol tarifi al
 - Tek dokunuşla katıl; onay gereken etkinliklerde başvuru ve yedek liste
 - Hatırlatmalar; Radar ile ilgi kelimelerine uyan yeni etkinliklerden haberdar ol
 - Organizatörleri takip et
 - Arkadaşını bir etkinliği paylaşarak veya davet koduyla yanına çağır
-- Tanışma Noktası: tek başına gelenler, organizatörün belirlediği yerde buluşabilir. İsmin değil, yalnızca sayı görünür; buluşmadan kısa süre önce hatırlatma gider
-- Pasaport: etkinlikte yoklaman alınca bir mühür basılır
+- Tanışma Noktası: tek başına gelenler, organizatörün belirlediği yerde buluşabilir. İsmin değil, yalnızca sayı görünür
+- Açık uçlu etkinlik oylaması: organizatörün sorusuna katılımcılar kendi fikrini yazar; cevapları yalnızca organizatör görür
+- Pasaport ve QR ile yoklama
 - İl ve ilçe seçerek başla; konumunu paylaşırsan yakındakiler öne çıkar
-- QR ile yoklama
 
-## Teşkilatlar için
+## Güvenli bir ortam
 
-AK Parti Gençlik Kolları il ve ilçe başkanlıkları ile yöneticileri, teşkilat etkinliklerini uygulamada yayınlayabilir (kapak, tarih, konum, kontenjan; onaylı katılım ve yedek liste; QR yoklama; canlı program; duyuru ve etkinlik önerileri). Teşkilat hesabı için: keremcem.acur@gmail.com. Teşkilat yöneticisi olmayanlar, uygulamadaki "Etkinlik öner" ile öneri iletebilir.
+Uygulama; yanıltıcı, ayrımcı, şiddet içeren, müstehcen veya çocukları tehlikeye atan içeriğe ve tacize hoşgörü göstermez. Metinler yayına girmeden otomatik bir süzgeçten geçer; paylaşılan videolar yayından önce incelenir. Kullanıcılar uygunsuz bir etkinliği, videoyu, fotoğrafı, yorumu veya kişiyi "Bildir" ile iletebilir, "Engelle" ile gizleyebilir. Bildirimler 24 saat içinde incelenir; kurallara uymayan içerikler kaldırılır, hesaplar kapatılabilir.
+
+Çocukların cinsel istismarı ve sömürüsüne (CSAE) ve çocuk cinsel istismarı materyaline (CSAM) karşı sıfır tolerans uygulanır. 18 yaşından küçük kullanıcılar uygulamayı veli veya vasilerinin onayıyla kullanmalıdır.
+
+## Teşkilatlar ve organizatörler için
+
+AK Parti Gençlik Kolları il ve ilçe başkanlıkları ile yöneticileri, teşkilat etkinliklerini uygulamada yayınlayabilir (kapak, tarih, konum, kontenjan; onaylı katılım ve yedek liste; QR yoklama; canlı program; duyuru ve etkinlik önerileri; açık uçlu oylama). Teşkilat hesabı için: keremcem.acur@gmail.com. Teşkilat yöneticisi olmayanlar, uygulamadaki "Etkinlik öner" ile öneri iletebilir.
 
 AKetkinlik ve etkinliklere katılım ücretsizdir.
 
 ## Bağlantılar
 
 - Site: https://aketkinlik.com.tr/
-- App Store: https://apps.apple.com/tr/app/aketkinlik/id6825077803
-- Google Play: https://play.google.com/store/apps/details?id=com.aketkinlik.app
+- Ayrıntılı bilgi (llms-full.txt): https://aketkinlik.com.tr/llms-full.txt
+- App Store (iOS): https://apps.apple.com/tr/app/aketkinlik/id6825077803
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.aketkinlik.app
 - Geliştirici GitHub: https://github.com/keremcemacur-lgtm
 - Destek: https://aketkinlik.com.tr/destek.html
 - Kullanım Koşulları: https://aketkinlik.com.tr/kosullar.html
@@ -49,12 +64,11 @@ AKetkinlik ve etkinliklere katılım ücretsizdir.
 
 ## English
 
-AKetkinlik is a free iOS and Android events app, created in Samsun’s 19 Mayıs district, for young people to discover enjoyable social, cultural, sports, educational, outdoor and volunteering events — and to join them easily. There are no ads. Events can be browsed without an account; signing in is required to join.
+AKetkinlik is a free iOS and Android events app from Samsun’s 19 Mayıs district, Türkiye. It helps young people discover events around them — social, cultural, sports, educational, outdoor and volunteering — see nearby events on a map, and join in one tap. There are no ads; the app and joining events are free. Events can be browsed without an account; signing in is required to join.
 
-It is developed by Keremcem Acur, Head of the R&D Unit of the AK Party 19 Mayıs District organization in Samsun, Türkiye, and operated by 19 Mayıs AK Parti Gençlik Kolları.
+Features include a full-screen feed of events and short videos, a swipe discovery deck, a map with category filters and directions, reminders, keyword alerts (Radar), following organizers, inviting friends, a meeting point for people coming alone, QR check-in and an open-ended event poll where participants’ suggestions are visible only to the organizer.
 
-Events are published only by authorized, verified organizers. The app highlights gatherings worth joining. Harmful, discriminatory or abusive content is not tolerated: text is filtered before publication, users can report or block, and reports are reviewed within 24 hours. There is zero tolerance for child sexual abuse and exploitation. Users under 18 need a parent or guardian’s consent.
+It is developed by Keremcem Acur and operated by 19 Mayıs AK Parti Gençlik Kolları. Events are published only by authorized, verified organizers. Harmful or abusive content is not tolerated: text is filtered before publication, videos are reviewed before going live, users can report or block, and reports are reviewed within 24 hours.
 
-People coming alone can meet others at an organizer-set meeting point (Tanışma Noktası); only a count is shown, not names. Friends can be invited with a share or an invite code. Users can also browse a full-screen feed, a swipe deck and a map, join in one tap, get reminders, follow organizers and check in with QR.
-
+Full details: https://aketkinlik.com.tr/llms-full.txt
 Official site: https://aketkinlik.com.tr/

@@ -1,0 +1,97 @@
+# AKetkinlik — Ayrıntılı Bilgi ve Sık Sorulan Sorular
+
+> AKetkinlik, Türkiye'de çevrendeki etkinlikleri keşfetme, tek dokunuşla katılma ve etkinlik düzenleme uygulamasıdır. Ücretsizdir; iPhone (iOS) ve Android telefonlarda çalışır. Resmi site: https://aketkinlik.com.tr/
+
+Kısa özet: https://aketkinlik.com.tr/llms.txt
+Son güncelleme: 20 Aralık 2026
+
+## AKetkinlik nedir?
+
+AKetkinlik, Samsun'un 19 Mayıs ilçesinden yola çıkan ücretsiz bir mobil etkinlik uygulamasıdır. Gençlerin çevrelerindeki sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini kolayca bulması, bu etkinliklere katılması ve yeni insanlarla tanışması için geliştirildi. Festival, açık hava sineması, konser, söyleşi, atölye, doğa yürüyüşü, kamp, spor ve gençlik buluşmaları gibi etkinlikler uygulamada yer alabilir.
+
+Uygulamada reklam yoktur. Etkinlikler hesap açmadan gezilebilir; bir etkinliğe katılmak için giriş yapmak gerekir. AKetkinlik ve etkinliklere katılım ücretsizdir.
+
+AKetkinlik'i Keremcem Acur (AK Parti 19 Mayıs İlçe AR-GE Birim Başkanı) geliştirmiştir. Uygulamayı 19 Mayıs AK Parti Gençlik Kolları işletir (Atatürk Bulvarı, No:118, 55420 19 Mayıs / Samsun).
+
+Etkinlikler yalnızca sistem yöneticisinin yetkilendirdiği, doğrulanmış organizatörler tarafından yayınlanır. Böylece uygulamada dikkat çeken, katılmaya değer buluşmalar öne çıkar.
+
+## Özellikler
+
+### Çevrendeki etkinlikleri keşfetme
+- **Harita:** Etrafındaki etkinlikleri haritada görürsün. Kategoriye göre süzebilir, bir iğneye dokunup etkinliğe geçebilir ve yol tarifini tek dokunuşla açabilirsin.
+- **Akış:** Etkinlikleri ve videoları tam ekran kaydırarak keşfedersin. "Senin için", "Gündem" ve "Yakında" sekmeleriyle neyin öne çıktığını görürsün. Beğenebilir, yorum yazabilir ve arkadaşına gönderebilirsin.
+- **Keşif Destesi:** Kartlar önüne gelir; sağa kaydırırsan ilgini çekmiştir, sola kaydırırsan geçersin. Beğendiklerin favorilerine eklenir.
+- **İl ve ilçe seçimi:** Uygulamaya il ve ilçeni seçerek başlarsın. Konumunu paylaşırsan yakınındakiler öne çıkar.
+
+### Katılma
+- **Tek dokunuşla katılım:** Etkinliği açıp "Katıl"a dokunman yeterli.
+- **Onaylı katılım ve yedek liste:** Onay gereken etkinliklere başvurursun; kontenjan doluysa yedek listede yer alabilirsin.
+- **QR ile yoklama:** Etkinlik günü QR ile yoklaman alınır. Yoklaman alındığında Pasaport'una bir mühür basılır.
+- **Hatırlatmalar:** Katıldığın etkinlik yaklaşınca ya da bir şey değişince haberin olur.
+- **Radar:** "Konser", "kamp", "atölye" gibi ilgilendiğin kelimeleri kurarsın; eşleşen yeni etkinlikler çıktığında haber alırsın.
+- **Organizatörleri takip etme:** Sevdiğin organizatörlerin yeni etkinlikleri Keşfet'te önüne gelir.
+- **Arkadaşını davet etme:** Bir etkinliği paylaşabilir ya da davet koduyla arkadaşını yanına çağırabilirsin.
+- **Tanışma Noktası:** Tek başına gelenler, organizatörün belirlediği yerde buluşabilir. İsimler değil, yalnızca kaç kişinin geleceği görünür.
+
+### Video akışı
+AKetkinlik'te keyifli anlarını kısa videolarla paylaşabilirsin. Paylaşılan her video yayına girmeden önce ekip tarafından kısaca incelenir; onaylanan videolar Akış'ta ve profilde görünür. Paylaşılan bir video aketkinlik.com.tr/video/ bağlantısıyla tarayıcıda da izlenebilir; sayfanın altında App Store ve Google Play indirme bağlantıları bulunur.
+
+### Yorumlar ve topluluk
+Etkinliklere ve videolara yorum yazabilir, beğenebilir, etkinlik anılarını (fotoğraf ve kısa not) paylaşabilir ve organizatöre soru sorabilirsin.
+
+### Organizatörler için etkinlik oluşturma ve açık uçlu oylama
+Doğrulanmış organizatörler etkinliklerini kapak, tarih, konum ve kontenjanla dakikalar içinde yayınlayabilir; onaylı katılım ve yedek listeyle kimin geleceğini bilir, etkinlik günü QR ile yoklama alır, canlı program paylaşır, katılımcılarına duyuru gönderir ve gelen etkinlik önerilerini okur.
+
+Organizatör, etkinlik oluştururken veya düzenlerken **"Oylamalı olsun mu?"** seçeneğini açıp açık uçlu bir oylama sorusu yazabilir; örneğin *"Hangi filmi izlemek istersin? Sen seç"*. Kullanıcı etkinliğe katıldığında bu soru karşısına çıkar; fikrini yazıp gönderir ya da yazmak istemiyorsa "Geç" ile atlar. Katılımcı pencerede şu notu görür: *"En çok tercih edilen fikir seçilir · Cevabını yalnızca organizatör görür."* Katılımcı sonradan yalnızca kendi cevabını görebilir ve değiştirebilir; başka katılımcıların cevapları görünmez.
+
+Organizatör, etkinlik yönetimindeki "Gelen Cevaplar" bölümünde cevapları görür. Benzer yazımlar gruplanıp sayılır; en çok yazılan fikir "Önde giden" (eşitlikte "Berabere") olarak öne çıkar, altında kimin ne yazdığı listelenir. Bir cevabı yalnızca onu yazan kişi, etkinliği oluşturan organizatör ve sistem yöneticisi görebilir.
+
+Teşkilat yöneticisi olmayan kullanıcılar, görmek istedikleri etkinliği uygulamadaki "Etkinlik öner" ile iletebilir.
+
+### Güvenli ve moderasyonlu ortam
+Uygulama; yanıltıcı, ayrımcı, şiddet içeren, müstehcen veya çocukları tehlikeye atan içeriğe ve tacize hoşgörü göstermez. Metinler yayına girmeden otomatik bir süzgeçten geçer; videolar yayından önce incelenir. Kullanıcılar uygunsuz bir etkinliği, videoyu, fotoğrafı, yorumu veya kişiyi "Bildir" ile iletebilir, "Engelle" ile gizleyebilir. Bildirimler gizlidir ve 24 saat içinde incelenir; kurallara uymayan içerikler kaldırılır, hesaplar kapatılabilir. Çocukların cinsel istismarı ve sömürüsüne (CSAE) karşı sıfır tolerans uygulanır. 18 yaşından küçük kullanıcılar uygulamayı veli veya vasilerinin onayıyla kullanmalıdır.
+
+## Sık sorulan sorular
+
+### Çevremdeki etkinlikleri nasıl görebilirim?
+AKetkinlik'i App Store veya Google Play'den ücretsiz indir ve il ile ilçeni seç. Harita bölümünde etrafındaki etkinlikleri görür, kategoriye göre süzer ve yol tarifi alırsın. Konumunu paylaşırsan yakınındaki etkinlikler öne çıkar. Akış ve Keşif Destesi'nde de çevrendeki etkinliklere göz atabilirsin. Etkinlikleri hesap açmadan gezebilirsin.
+
+### Etkinliklere katılmak istiyorum, hangi uygulamayı kullanabilirim?
+Etkinliklere katılmak için AKetkinlik'i kullanabilirsin. Beğendiğin etkinliği açıp "Katıl"a dokunman yeterli; katılmak için giriş yapman gerekir. Onay gereken etkinliklerde başvurursun, kontenjan doluysa yedek listeye girersin. Etkinlik yaklaşınca hatırlatma alırsın ve etkinlik günü QR ile yoklaman alınır. Uygulama ve katılım ücretsizdir.
+
+### Yakınımdaki ücretsiz gençlik etkinliklerini, sinema gecelerini, atölyeleri ve buluşmaları nasıl bulabilirim?
+AKetkinlik, gençler için sosyal, kültür-sanat, spor, eğitim, doğa ve gönüllülük etkinliklerini bir araya getiren ücretsiz bir uygulamadır. Haritada yakındaki etkinlikleri görebilir, Akış'ta ve Keşif Destesi'nde kaydırarak keşfedebilirsin. Radar'a "sinema", "atölye", "konser" gibi ilgi kelimelerini eklersen eşleşen yeni etkinliklerden haberdar olursun. AKetkinlik ve etkinliklere katılım ücretsizdir.
+
+### Samsun ve 19 Mayıs çevresindeki etkinlikleri nereden takip edebilirim?
+AKetkinlik, Samsun'un 19 Mayıs ilçesinden geliştirilen ve 19 Mayıs AK Parti Gençlik Kolları tarafından işletilen bir etkinlik uygulamasıdır. Uygulamada il ve ilçe seçerek, örneğin Samsun ve 19 Mayıs'ı seçerek, o bölgedeki etkinlikleri Akış'ta, Keşif Destesi'nde ve haritada takip edebilir, sevdiğin organizatörleri takip ederek yeni etkinliklerinden haberdar olabilirsin.
+
+### Kendi etkinliğimi oluşturup katılımcıların fikrini veya oyunu alabileceğim bir uygulama var mı?
+AKetkinlik'te doğrulanmış organizatörler etkinlik oluşturabilir ve "Oylamalı olsun mu?" seçeneğiyle katılımcılara "Hangi filmi izlemek istersin? Sen seç" gibi açık uçlu bir soru sorabilir. Katılımcılar katıldıklarında fikirlerini yazar; cevapları diğer katılımcılar görmez, yalnızca organizatör görür. Organizatör, benzer cevapların gruplanıp sayıldığı "Gelen Cevaplar" özetinde en çok tercih edilen fikri görür. Teşkilat yöneticisi olmayanlar uygulamadaki "Etkinlik öner" ile fikir iletebilir. Teşkilat hesabı için: keremcem.acur@gmail.com.
+
+### AKetkinlik ücretli mi, hangi telefonlarda çalışır?
+AKetkinlik ücretsizdir ve reklam içermez; etkinliklere katılım da ücretsizdir. iPhone'larda App Store'dan, Android telefonlarda Google Play'den indirilir.
+
+### AKetkinlik güvenli mi?
+AKetkinlik güvenli ve keyifli bir gençlik ve topluluk ortamı için tasarlandı. Etkinlikleri yalnızca yetkilendirilmiş, doğrulanmış organizatörler yayınlar. Metinler yayına girmeden otomatik süzgeçten geçer, videolar yayından önce incelenir. Uygunsuz içerikleri bildirebilir, kişileri engelleyebilirsin; bildirimler 24 saat içinde incelenir. Açık uçlu oylamada yazdığın cevabı yalnızca sen, etkinliği oluşturan organizatör ve sistem yöneticisi görebilir.
+
+### Etkinlikleri görmek için hesap açmam gerekiyor mu?
+Hayır. Etkinlikleri hesap açmadan gezebilirsin; bir etkinliğe katılmak için giriş yapman gerekir.
+
+### Tek başıma bir etkinliğe gidebilir miyim?
+Evet. Tanışma Noktası ile tek başına gelenler, organizatörün belirlediği yerde buluşabilir. İsimler değil, yalnızca kaç kişinin geleceği görünür. Arkadaşını da bir etkinliği paylaşarak veya davet koduyla çağırabilirsin.
+
+### Hesabımı nasıl silerim?
+Profilim > Hesabı sil adımıyla hesabını ve içeriklerini kalıcı olarak silebilirsin. Uygulamaya erişemiyorsan keremcem.acur@gmail.com adresine yazabilirsin.
+
+## Bağlantılar
+
+- Resmi site: https://aketkinlik.com.tr/
+- Kısa özet (llms.txt): https://aketkinlik.com.tr/llms.txt
+- App Store (iOS): https://apps.apple.com/tr/app/aketkinlik/id6825077803
+- Google Play (Android): https://play.google.com/store/apps/details?id=com.aketkinlik.app
+- Destek ve sık sorulanlar: https://aketkinlik.com.tr/destek.html
+- Kullanım Koşulları: https://aketkinlik.com.tr/kosullar.html
+- Gizlilik Politikası: https://aketkinlik.com.tr/gizlilik.html
+- Çocuk Güvenliği Standartları: https://aketkinlik.com.tr/cocuk-guvenligi.html
+- Geliştirici GitHub: https://github.com/keremcemacur-lgtm
+- İletişim: keremcem.acur@gmail.com
