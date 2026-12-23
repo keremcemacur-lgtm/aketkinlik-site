@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aketkinlik.app",
+      "sha256_cert_fingerprints": [
+        "6E:D9:8F:7B:FB:9E:46:A1:00:35:C0:30:EE:09:EA:9C:0A:E2:8D:BB:9C:CA:04:28:AE:4B:A8:17:06:77:EC:C7",
+        "A1:51:6B:F0:3F:1A:BF:C2:2B:0C:1E:33:4A:46:DC:2E:C4:8E:CE:60:32:2A:60:CC:D1:DF:8B:5C:01:FD:3E:44",
+        "83:9A:D0:FD:D2:30:AC:48:45:28:BD:D2:8B:D8:79:4A:A8:74:1A:ED:07:E1:00:8D:C6:18:EE:95:A1:26:1B:50",
+        "D1:9B:6B:1A:E5:2E:04:35:B3:2B:A1:03:B1:BD:06:DF:29:90:88:EF:ED:33:93:E0:78:F4:BF:89:93:4F:DF:32"
+      ]
+    }
+  }
+]
